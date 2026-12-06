@@ -1,0 +1,2 @@
+{
+  "heading":"Patch notes","intro":"Fictional patch notes used by the Steam fixture.","entries":[{"id":"star-patch-one","title":"Fixture patch one","type":"update","releasedAt":"2026-12-02","summary":"Adjusts a fictional ship value.","changes":["Updates `Aurora` test cargo."],"sources":[{"label":"Fixture patch source","url":"https://example.com/star-patch","verifiedAt":"2026-12-03"}]}]}

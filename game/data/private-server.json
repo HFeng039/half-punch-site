@@ -1,0 +1,61 @@
+{
+  "heading": "Half Punch private server and sandbox guide",
+  "summary": "Half Punch disables the standard free Roblox private server. The verified private option is the 39 Robux Private Server Sandbox pass, which includes admin controls but does not save progress.",
+  "sections": [
+    {
+      "id": "buy",
+      "heading": "How the sandbox works",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Private Server Sandbox costs 39 Robux and appeared on November 2, 2026 after an earlier 25 Robux Private Server + version. It grants a private sandbox and a plus button in the top-left corner."
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "title": "Nothing is saved",
+          "text": "The in-game shop explicitly warns that nothing done in the sandbox is saved. You cannot farm persistent Coins or kill counts against bots there."
+        },
+        {
+          "type": "image",
+          "src": "/images/official/half-punch-game-icon-03e5a76f6dda.webp",
+          "alt": "Half Punch game icon",
+          "caption": "Official Half Punch game icon from its Roblox game page."
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "heading": "Admin panel options",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "God Mode",
+            "Fly and Speed",
+            "Size and Body Types",
+            "Knockback settings",
+            "NPC and bot spawning"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Use the sandbox for practicing swings, grabs, aerial kicks, wall climbs, and timing without public-match pressure. For progression, return to public or matchmade servers, where X2 Earnings doubles Kill Coins and KO Coins."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "question": "Can you use a free private server?",
+              "answer": "No. Standard free Roblox private servers are disabled for Half Punch. The paid sandbox pass is the verified private option."
+            },
+            {
+              "question": "Does the private server progress save?",
+              "answer": "No. Admin sandbox sessions and bot farming do not save persistent progress."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

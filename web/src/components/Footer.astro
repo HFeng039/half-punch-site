@@ -1,0 +1,25 @@
+---
+import { navigationFor } from "../lib/routes.mjs";
+
+interface Props {
+  pages: any[];
+  siteName: string;
+  showPrivacySettings?: boolean;
+}
+
+const { pages, siteName, showPrivacySettings = false } = Astro.props;
+const links = navigationFor(pages, "footer");
+---
+
+<footer class="site-footer border-t border-line">
+  <div class="mx-auto grid max-w-6xl gap-6 px-4 py-10 lg:grid-cols-[1fr_auto]">
+    <div>
+      <p class="text-lg font-black">{siteName}</p>
+      <p class="mt-2 max-w-xl text-sm text-muted">Independent player guide with data sourced from the site's configured content files.</p>
+    </div>
+    <nav class="grid max-w-sm grid-cols-2 gap-2 text-sm sm:grid-cols-3" aria-label="Footer">
+      {links.map((entry: any) => <a href={entry.route} class="footer-link font-semibold underline-offset-4 hover:underline">{entry.label}</a>)}
+      {showPrivacySettings && <button type="button" data-open-consent hidden class="footer-link text-left font-semibold underline-offset-4 hover:underline">Privacy Settings</button>}
+    </nav>
+  </div>
+</footer>

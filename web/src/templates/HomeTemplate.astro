@@ -1,0 +1,80 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import ContentBlock from "../components/ContentBlock.astro";
+import { pageById } from "../lib/routes.mjs";
+import { homeUi } from "../config/site";
+
+interface Props { page: any; content: any; pages: any[]; }
+const { page, content, pages } = Astro.props;
+const coreToolIds = new Set(["controls", "kill-sound-ids", "codes", "gamepasses"]);
+const guideIds = new Set(["combos", "how-to-grab", "upgrades", "private-server"]);
+const cardKind = (id: string) => coreToolIds.has(id) ? "is-tool" : guideIds.has(id) ? "is-guide" : "";
+const cardLabel = (id: string) => coreToolIds.has(id) ? "Core tool" : guideIds.has(id) ? "Guide" : "Explore";
+---
+
+<BaseLayout title={page.seo.title} description={page.seo.description} route={page.route} pages={pages} ogImage={page.seo.ogImage} publishedAt={page.publishedAt} updatedAt={page.updatedAt} content={content}>
+  <section
+    class:list={[
+      "home-hero relative overflow-hidden border-b border-line",
+      homeUi.hero.layout === "banner" ? "min-h-[18rem]" : "min-h-[12rem]",
+    ]}
+    style={homeUi.hero.backgroundImage ? `background-image:url('${homeUi.hero.backgroundImage}');background-size:cover;background-position:center;` : undefined}
+  >
+    {homeUi.hero.overlayOpacity > 0 && <div class="absolute inset-0" style={`background:linear-gradient(90deg, rgba(9,13,22,.92) 0%, rgba(9,13,22,.78) 48%, rgba(9,13,22,.32) 100%);opacity:${homeUi.hero.overlayOpacity};`} aria-hidden="true"></div>}
+    <div class:list={[
+      "relative mx-auto max-w-container px-4 pb-9 pt-8 lg:pb-12 lg:pt-10",
+      homeUi.hero.layout === "split" ? "grid gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,42rem)] lg:items-center lg:gap-7" : "max-w-3xl",
+      homeUi.hero.headingPlacement === "center" ? "text-center" : "",
+    ]}>
+      <div>
+        <h1 class="max-w-3xl text-4xl font-black leading-tight sm:text-5xl">{content.heading}</h1>
+        <p class="hero-intro mt-3 max-w-2xl text-lg leading-7 text-muted">{content.summary}</p>
+        <div class="mt-4 flex flex-wrap gap-2">
+          <a class="arena-button arena-button-primary" href="/controls/">Controls Guide</a>
+          <a class="arena-button arena-button-secondary" href="/kill-sound-ids/">Kill Sound IDs</a>
+        </div>
+        <div class="mt-4 flex flex-wrap gap-2">
+          <span class="info-badge"><strong>Up to 7</strong> players</span>
+          <span class="info-badge"><strong>PC · PS5 · Xbox</strong> Mobile</span>
+          <span class="info-badge"><strong>7</strong> verified combos</span>
+        </div>
+      </div>
+      {homeUi.hero.layout === "split" && homeUi.hero.backgroundImage && (
+        <figure class="hero-media relative aspect-[16/9] overflow-hidden rounded-themeCard">
+          <img src={homeUi.hero.backgroundImage} alt="Official Half Punch promotional artwork showing a masked fighter" class="h-full w-full object-cover" loading="eager" decoding="async" />
+        </figure>
+      )}
+    </div>
+  </section>
+
+  {homeUi.sections.includes("featured") && content.featuredPageIds.length > 0 && (
+    <section class="mx-auto max-w-container px-4 py-section">
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {content.featuredPageIds.map((id: string) => {
+          const target = pageById(pages, id);
+          if (!target) return null;
+          const kind = cardKind(id);
+          return (
+            <a class:list={["nav-card", kind]} href={target.route}>
+              <p class:list={["nav-card-label", kind]}>{cardLabel(id)}</p>
+              <p class="nav-card-title mt-3 text-lg font-bold leading-6">{target.seo.title}</p>
+              <p class="mt-2 text-sm leading-6 text-muted">{target.seo.description}</p>
+            </a>
+          );
+        })}
+      </div>
+    </section>
+  )}
+  {homeUi.sections.includes("content") && (
+    <section class="mx-auto max-w-container space-y-10 px-4 pb-16">
+      {content.sections.map((section: any) => (
+        <section id={section.id}>
+          <h2 class="section-heading">{section.heading}</h2>
+          <div class="mt-5 grid gap-5">
+            {section.blocks.map((block: any) => <ContentBlock block={block} />)}
+          </div>
+        </section>
+      ))}
+    </section>
+  )}
+</BaseLayout>

@@ -1,0 +1,124 @@
+---
+interface Props {
+  enabled: boolean;
+  measurementId: string | null;
+  productionHostname: string | null;
+  storageKey: string | null;
+}
+
+const { enabled, measurementId, productionHostname, storageKey } = Astro.props;
+---
+
+{enabled && measurementId && productionHostname && storageKey && (
+<section id="consent-panel" class="consent-panel fixed inset-x-3 bottom-3 z-50 hidden rounded-themeCard border border-line p-4 shadow-lg sm:left-auto sm:max-w-md" role="region" aria-label="Analytics consent">
+  <h2 class="text-lg font-bold">Analytics consent</h2>
+  <p class="mt-2 text-sm leading-6 text-muted">This site uses Google Analytics 4 only after you choose Allow. You can withdraw consent at any time from Privacy Settings.</p>
+  <div class="mt-4 flex flex-wrap gap-2">
+    <button type="button" data-consent="granted" class="accent-button min-h-11 rounded-themeControl bg-accent px-4 text-sm font-bold">Allow analytics</button>
+    <button type="button" data-consent="denied" class="quiet-button min-h-11 rounded-themeControl border border-line px-4 text-sm font-bold">Deny analytics</button>
+  </div>
+</section>
+)}
+
+{enabled && measurementId && productionHostname && storageKey && (
+<script is:inline define:vars={{ measurementId, productionHostname, storageKey }}>
+(() => {
+  const banner = document.getElementById("consent-panel");
+  const settingsButton = document.querySelector("[data-open-consent]");
+  const scripts = () => [...document.querySelectorAll("script[data-ga4-script]")];
+  const guard = (state) => {
+    const blocked = state !== "granted";
+    const analyticsUrl = (url) => {
+      try {
+        const value = new URL(url, window.location.href);
+        return /(?:^|\.)google-analytics\.com$/.test(value.hostname) || /(?:^|\.)googletagmanager\.com$/.test(value.hostname);
+      } catch { return false; }
+    };
+    if (blocked) scripts().forEach((script) => script.remove());
+    const originalFetch = window.fetch?.bind(window);
+    if (originalFetch) {
+      window.fetch = blocked ? (input, init) => analyticsUrl(input instanceof Request ? input.url : String(input))
+        ? Promise.reject(new Error("GA4 request blocked by consent"))
+        : originalFetch(input, init) : originalFetch;
+    }
+    const originalBeacon = navigator.sendBeacon?.bind(navigator);
+    if (originalBeacon) {
+      navigator.sendBeacon = blocked ? (url, data) => analyticsUrl(String(url)) ? false : originalBeacon(url, data) : originalBeacon;
+    }
+  };
+  const readState = () => {
+    try {
+      const raw = window.localStorage.getItem(storageKey);
+      if (!raw) return { version: 1, analytics: "unset", updatedAt: null };
+      const value = JSON.parse(raw);
+      if (value?.version !== 1 || !["unset", "denied", "granted"].includes(value.analytics)) {
+        return { version: 1, analytics: "unset", updatedAt: null };
+      }
+      return { version: 1, analytics: value.analytics, updatedAt: value.updatedAt ?? null };
+    } catch {
+      return { version: 1, analytics: "unset", updatedAt: null };
+    }
+  };
+  const setVisibility = (element, visible) => {
+    if (!element) return;
+    element.hidden = !visible;
+    element.classList.toggle("hidden", !visible);
+  };
+  const writeState = (analytics) => {
+    const value = { version: 1, analytics, updatedAt: analytics === "unset" ? null : new Date().toISOString() };
+    window.localStorage.setItem(storageKey, JSON.stringify(value));
+    return value;
+  };
+  const loadAnalytics = () => {
+    if (scripts().length > 0 || window.__gameSiteGa4Loaded) return;
+    window.__gameSiteGa4Loaded = true;
+    const script = document.createElement("script");
+    script.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(measurementId)}`;
+    script.async = true;
+    script.dataset.ga4Script = measurementId;
+    document.head.append(script);
+    window.dataLayer = window.dataLayer || [];
+    function gtag(...args) { window.dataLayer.push(args); }
+    gtag("js", new Date());
+    gtag("config", measurementId, { anonymize_ip: true });
+  };
+  const update = () => {
+    const formal = window.location.protocol === "https:" && window.location.hostname === productionHostname;
+    if (!formal) {
+      banner?.remove();
+      settingsButton?.remove();
+      guard("denied");
+      return;
+    }
+    const state = readState();
+    guard(state.analytics);
+    if (state.analytics === "granted") loadAnalytics();
+    setVisibility(banner, state.analytics === "unset");
+    setVisibility(settingsButton, true);
+    if (!settingsButton.dataset.consentBound) {
+      settingsButton.addEventListener("click", () => {
+        banner.hidden = false;
+        banner.classList.remove("hidden");
+      });
+      settingsButton.dataset.consentBound = "true";
+    }
+  };
+  document.querySelectorAll("[data-consent]").forEach((button) => {
+    button.addEventListener("click", () => {
+      const choice = button.getAttribute("data-consent");
+      if (choice !== "granted" && choice !== "denied") return;
+      const state = writeState(choice);
+      guard(state.analytics);
+      if (choice === "granted") loadAnalytics();
+      setVisibility(banner, false);
+    });
+  });
+  if (!window.__gameSiteConsentBound) {
+    window.addEventListener("storage", update);
+    document.addEventListener("visibilitychange", update);
+    window.__gameSiteConsentBound = true;
+  }
+  update();
+})();
+</script>
+)}

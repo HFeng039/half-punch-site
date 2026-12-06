@@ -1,0 +1,9 @@
+{
+  "hero": {
+    "layout": "banner",
+    "backgroundImage": "/images/aurora.svg",
+    "overlayOpacity": 0.45,
+    "headingPlacement": "center"
+  },
+  "sections": ["content", "featured"]
+}

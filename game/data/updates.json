@@ -1,0 +1,155 @@
+{
+  "heading": "Half Punch updates and store changes",
+  "intro": "This timeline includes only dated events in the verified source pack. The Big G Studio frequently pushes silent updates, so the absence of official patch notes does not mean the game is unchanged.",
+  "entries": [
+    {
+      "id": "launch",
+      "title": "Roblox launch",
+      "type": "event",
+      "releasedAt": "2026-10-26",
+      "summary": "Half Punch went live on Roblox.",
+      "changes": [
+        "Created as a physics ragdoll brawler by The Big G Studio.",
+        "The public creation timestamp is 17:22 UTC on October 26, 2026."
+      ],
+      "sources": [
+        {
+          "label": "Official Roblox game page",
+          "url": "https://www.roblox.com/games/73547227876007/Half-Punch",
+          "verifiedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "private-server-release",
+      "title": "Private Server Sandbox and Legs Aura change",
+      "type": "update",
+      "releasedAt": "2026-11-02",
+      "summary": "The consolidated private-server pass launched and the old Legs Aura pass left sale.",
+      "changes": [
+        "Private Server Sandbox appeared at 39 Robux after the earlier 25 Robux Private Server + version.",
+        "Legs Aura was superseded by the consolidated Auras pass and went off sale."
+      ],
+      "sources": [
+        {
+          "label": "Official Roblox game page",
+          "url": "https://www.roblox.com/games/73547227876007/Half-Punch",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "label": "Rolimons game snapshot",
+          "url": "https://www.rolimons.com/game/73547227876007",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "label": "RoTerminal game snapshot",
+          "url": "https://roterminal.co/g/10773149360-half-punch",
+          "verifiedAt": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "downtime-return",
+      "title": "Return after downtime",
+      "type": "event",
+      "releasedAt": "2026-11-18",
+      "summary": "Half Punch returned after a November downtime window.",
+      "changes": [
+        "The verified downtime window was November 12 through November 17, with return on November 18."
+      ],
+      "sources": [
+        {
+          "label": "Official Roblox game page",
+          "url": "https://www.roblox.com/games/73547227876007/Half-Punch",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "label": "RoTerminal game snapshot",
+          "url": "https://roterminal.co/g/10773149360-half-punch",
+          "verifiedAt": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "monster-launch",
+      "title": "Monster form launch",
+      "type": "update",
+      "releasedAt": "2026-11-24",
+      "summary": "The five-minute and permanent Monster products arrived.",
+      "changes": [
+        "MONSTER (5 MIN) launched at 169 Robux.",
+        "PERMANENT Monster launched at 4,999 Robux with a 1.35x body size and Max Upgrades.",
+        "Monster is not invincible; it can still be knocked down or stunned."
+      ],
+      "sources": [
+        {
+          "label": "Official Roblox game page",
+          "url": "https://www.roblox.com/games/73547227876007/Half-Punch",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "label": "Rolimons game snapshot",
+          "url": "https://www.rolimons.com/game/73547227876007",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "label": "RoTerminal game snapshot",
+          "url": "https://roterminal.co/g/10773149360-half-punch",
+          "verifiedAt": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "x2-price-cut",
+      "title": "X2 Earnings price cut",
+      "type": "update",
+      "releasedAt": "2026-12-02",
+      "summary": "X2 Earnings moved from 249 to 219 Robux.",
+      "changes": [
+        "Rolimons showed the lower 219 Robux price on December 2.",
+        "RoTerminal confirmed the same price on December 3.",
+        "Older fan pages may still show 249 Robux."
+      ],
+      "sources": [
+        {
+          "label": "Official Roblox game page",
+          "url": "https://www.roblox.com/games/73547227876007/Half-Punch",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "label": "Rolimons game snapshot",
+          "url": "https://www.rolimons.com/game/73547227876007",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "label": "RoTerminal game snapshot",
+          "url": "https://roterminal.co/g/10773149360-half-punch",
+          "verifiedAt": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "silent-studio-update",
+      "title": "Silent Studio update",
+      "type": "update",
+      "releasedAt": "2026-12-03",
+      "summary": "Roblox recorded a Studio update without published patch notes.",
+      "changes": [
+        "The latest verified Studio timestamp is 20:49 UTC on December 3, 2026.",
+        "No official written patch notes were available for this update at verification time."
+      ],
+      "sources": [
+        {
+          "label": "Official Roblox game page",
+          "url": "https://www.roblox.com/games/73547227876007/Half-Punch",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "label": "RoTerminal game snapshot",
+          "url": "https://roterminal.co/g/10773149360-half-punch",
+          "verifiedAt": "2026-12-03"
+        }
+      ]
+    }
+  ]
+}

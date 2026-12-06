@@ -1,0 +1,26 @@
+{
+  "templateVersion": "1.0.1",
+  "initialized": true,
+  "name": "Half Punch",
+  "shortName": "Half Punch",
+  "slug": "half-punch",
+  "platform": "roblox",
+  "siteUrl": "https://halfpunch.online",
+  "locale": "en",
+  "officialUrl": "https://www.roblox.com/games/73547227876007/Half-Punch",
+  "contact": {
+    "email": "contact@halfpunch.online",
+    "operatorName": "Independent Guide Editor"
+  },
+  "seo": {
+    "defaultOgImage": "/images/official/half-punch-masked-fighter-hero-2d0538cb10f3.webp",
+    "twitterCard": "summary_large_image"
+  },
+  "analytics": {
+    "gaMeasurementId": "G-CKE7ZTDBQR"
+  },
+  "indexNow": {
+    "enabled": true,
+    "key": "54842a8a680b102ea969b0c8f6067eca"
+  }
+}

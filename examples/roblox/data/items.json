@@ -1,0 +1,13 @@
+{
+  "heading": "Example Quest item catalog",
+  "intro": "A small catalog used to test registered detail routes and unknown values.",
+  "fields": [
+    {"key":"rarity","label":"Rarity","type":"string","sortable":true,"filterable":true,"showInList":true},
+    {"key":"damage","label":"Damage","type":"number","unit":"points","sortable":true,"showInList":true},
+    {"key":"tradeable","label":"Tradeable","type":"boolean","showInList":true}
+  ],
+  "items": [
+    {"id":"copper-blade","name":"Copper Blade","description":"A **fictional** starter weapon used for template testing.","image":"/images/copper-blade.svg","attributes":{"rarity":"Common","damage":12,"tradeable":false},"obtaining":["Craft with three fictional copper bars."],"sources":[{"label":"Fixture source","url":"https://example.com/fixture-source","verifiedAt":"2026-12-03"}],"relatedPageIds":["getting-started"]},
+    {"id":"hidden-relic","name":"Hidden Relic","attributes":{"rarity":"Unknown","damage":null,"tradeable":false},"obtaining":["No detail page is registered for this test item."],"sources":[],"relatedPageIds":[]}
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "heading": "How to unlock and use Grab in Half Punch",
+  "summary": "Grab stays locked until you like the Half Punch experience and join The Big G Studio official Roblox community. The full unlock takes three steps, and the base cooldown is 30 seconds.",
+  "sections": [
+    {
+      "id": "unlock",
+      "heading": "Unlock Grab",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            "Like [Half Punch on Roblox](https://www.roblox.com/games/73547227876007/Half-Punch).",
+            "Join [The Big G Studio official Roblox community](https://www.roblox.com/communities/597522028/the-big-g-studio).",
+            "Rejoin Half Punch, open the menu, enter Upgrade, scroll to the bottom, and select Unlock."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "HUD message",
+          "text": "The game's locked-grab banner points to the Upgrade menu and community requirement. The official community had 1.4 million or more members at verification."
+        }
+      ]
+    },
+    {
+      "id": "use",
+      "heading": "Grab by platform",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            {
+              "key": "platform",
+              "label": "Platform"
+            },
+            {
+              "key": "grab",
+              "label": "Grab input"
+            }
+          ],
+          "rows": [
+            {
+              "platform": "PC",
+              "grab": "Q for left hand, E for right hand"
+            },
+            {
+              "platform": "PS5",
+              "grab": "L1 or R1; both for a two-handed lift"
+            },
+            {
+              "platform": "Xbox",
+              "grab": "LB or RB; both for a two-handed lift"
+            },
+            {
+              "platform": "Mobile",
+              "grab": "GRAB L or GRAB R buttons"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Hold the input while reaching for an open palm. Q plus E lifts a target on PC. The GRAB R mobile button displays HELD and its cooldown timer after a catch."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "question": "Why is Grab still locked?",
+              "answer": "Complete both Roblox actions, then fully rejoin the experience before selecting Unlock in Upgrade."
+            },
+            {
+              "question": "How long is the cooldown?",
+              "answer": "The verified base cooldown is 30 seconds. Higher Grab Cooldown upgrades may change that interval, but the exact cap is unconfirmed."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import InlineText from "../components/InlineText.astro";
+import { pageUi } from "../config/site";
+
+interface Props { page: any; content: any; pages: any[]; }
+const { page, content, pages } = Astro.props;
+const listFields = content.fields.filter((field: any) => field.showInList !== false);
+const ui = pageUi.get(page.id) ?? { view: "cards", cardSize: "medium", filterPosition: "top" };
+const detailRoutes = new Map(pages.filter((target: any) => target.status === "published" && target.type === "catalog-detail" && target.dataFile === page.dataFile).map((target: any) => [target.itemId, target.route]));
+const attribute = (item: any, key: string) => item.attributes?.[key];
+---
+
+<BaseLayout title={page.seo.title} description={page.seo.description} route={page.route} pages={pages} ogImage={page.seo.ogImage} publishedAt={page.publishedAt} updatedAt={page.updatedAt} content={content}>
+  <div class="mx-auto max-w-container px-4 py-10">
+    <h1 class="text-3xl font-black sm:text-5xl">{content.heading}</h1>
+    <p class="mt-4 max-w-3xl text-lg leading-8 text-muted">{content.intro}</p>
+
+    {ui.filterPosition === "top" && (
+      <label class="mt-6 block max-w-sm text-sm font-semibold" for="catalog-filter">
+        Filter catalog
+        <input id="catalog-filter" data-catalog-filter type="search" class="site-input mt-2 min-h-11 w-full rounded-themeControl border border-line px-3" placeholder="Search name or fields" />
+      </label>
+    )}
+
+    {ui.view === "cards" && (
+    <section class="mt-8">
+      <h2 class="section-heading">Cards</h2>
+      <div id="catalog-cards" class:list={["mt-5 grid gap-4 sm:grid-cols-2", ui.cardSize === "small" ? "lg:grid-cols-4" : ui.cardSize === "large" ? "lg:grid-cols-2" : "lg:grid-cols-3"]}>
+        {content.items.map((item: any) => {
+          const detail = detailRoutes.get(item.id);
+          return (
+            <article data-catalog-card class="panel p-5">
+              {detail ? <a href={detail} class="text-lg font-bold underline-offset-4 hover:underline">{item.name}</a> : <h3 class="text-lg font-bold">{item.name}</h3>}
+              {item.description && <p class="mt-2 text-sm leading-6 text-muted"><InlineText nodes={item.description} /></p>}
+              <dl class="mt-3 grid gap-1 text-sm">
+                {listFields.map((field: any) => (
+                  <div class="flex justify-between gap-3"><dt class="text-muted">{field.label}</dt><dd data-field={field.key}>{attribute(item, field.key) ?? "Unknown"}</dd></div>
+                ))}
+              </dl>
+            </article>
+          );
+        })}
+      </div>
+    </section>
+    )}
+
+    {ui.view === "table" && (
+    <section class="mt-8">
+      <h2 class="section-heading">Table</h2>
+      <div class="table-shell mt-5 overflow-x-auto">
+        <table class="data-table" data-catalog-table>
+          <thead><tr>{listFields.map((field: any) => <th scope="col"><button type="button" data-sort-key={field.key} class="inline-flex items-center gap-1">{field.label}{field.sortable !== false && <span aria-hidden="true">↕</span>}</button></th>)}</tr></thead>
+          <tbody>
+            {content.items.map((item: any) => (
+              <tr data-catalog-row>{listFields.map((field: any) => <td data-field={field.key}>{attribute(item, field.key) ?? "Unknown"}</td>)}</tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p data-catalog-empty hidden class="mt-4 text-sm font-semibold text-muted">No catalog entries match the filter.</p>
+    </section>
+    )}
+  </div>
+
+  <script>
+    const filter = document.querySelector<HTMLInputElement>("[data-catalog-filter]");
+    const rows = [...document.querySelectorAll<HTMLTableRowElement>("[data-catalog-row]")];
+    const cards = [...document.querySelectorAll<HTMLElement>("[data-catalog-card]")];
+    const empty = document.querySelector<HTMLElement>("[data-catalog-empty]");
+    const applyFilter = () => {
+      const query = (filter?.value ?? "").trim().toLowerCase();
+      let visible = 0;
+      for (const row of rows) {
+        const matches = query === "" || Boolean(row.textContent?.toLowerCase().includes(query));
+        row.hidden = !matches;
+        if (matches) visible += 1;
+      }
+      for (const card of cards) {
+        const matches = query === "" || Boolean(card.textContent?.toLowerCase().includes(query));
+        card.hidden = !matches;
+      }
+      if (empty) empty.hidden = visible !== 0;
+    };
+    filter?.addEventListener("input", applyFilter);
+    document.querySelectorAll<HTMLButtonElement>("[data-sort-key]").forEach((button) => {
+      let descending = false;
+      button.addEventListener("click", () => {
+        const key = button.dataset.sortKey;
+        descending = !descending;
+        rows.sort((left, right) => {
+          const a = left.querySelector(`[data-field="${key}"]`)?.textContent ?? "";
+          const b = right.querySelector(`[data-field="${key}"]`)?.textContent ?? "";
+          const leftNumber = Number(a);
+          const rightNumber = Number(b);
+          const result = Number.isFinite(leftNumber) && Number.isFinite(rightNumber) && a !== "" && b !== "" ? leftNumber - rightNumber : a.localeCompare(b);
+          return descending ? result * -1 : result;
+        }).forEach((row) => row.parentElement?.append(row));
+      });
+    });
+  </script>
+</BaseLayout>

@@ -1,0 +1,137 @@
+{
+  "heading": "All seven Half Punch combos",
+  "summary": "The verified combo set is Chained Hooks, Chained Jabs, Cartwheel Kick, Backflip Kick, Fence Grapple, Suplex Throw, and Forward Jump Throw. Aerial kicks and throws can knock you out if your head hits first.",
+  "sections": [
+    {
+      "id": "table",
+      "heading": "Combo inputs",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            {
+              "key": "combo",
+              "label": "Combo"
+            },
+            {
+              "key": "pc",
+              "label": "PC"
+            },
+            {
+              "key": "ps5",
+              "label": "PS5"
+            },
+            {
+              "key": "xbox",
+              "label": "Xbox"
+            },
+            {
+              "key": "risk",
+              "label": "Self-stun risk"
+            }
+          ],
+          "rows": [
+            {
+              "combo": "Chained Hook Strikes",
+              "pc": "Hold M1 + M2 + sweep mouse left/right",
+              "ps5": "Hold R2 + L2 + sweep Right Stick left/right",
+              "xbox": "Hold RT + LT + sweep Right Stick left/right",
+              "risk": "No"
+            },
+            {
+              "combo": "Chained Jabs",
+              "pc": "Hold M1 + M2 + move mouse back-to-front rapidly",
+              "ps5": "Hold R2 + L2 + flick Right Stick back-to-front",
+              "xbox": "Hold RT + LT + flick Right Stick back-to-front",
+              "risk": "No"
+            },
+            {
+              "combo": "Cartwheel Kick",
+              "pc": "Space + hold W (land feet-first)",
+              "ps5": "Cross (X) + hold Left Stick forward",
+              "xbox": "A + hold Left Stick forward",
+              "risk": "Yes"
+            },
+            {
+              "combo": "Backflip Kick",
+              "pc": "Space + hold S (land feet-first)",
+              "ps5": "Cross (X) + hold Left Stick backward",
+              "xbox": "A + hold Left Stick backward",
+              "risk": "Yes"
+            },
+            {
+              "combo": "Fence Grapple",
+              "pc": "Hold E/Q + Shift + W into arena fence",
+              "ps5": "Hold R1 + L3 + Left Stick forward into fence",
+              "xbox": "Hold RB + LS + Left Stick forward into fence",
+              "risk": "No"
+            },
+            {
+              "combo": "Suplex Throw",
+              "pc": "Behind opponent: Hold E + Q + Space + S",
+              "ps5": "Behind opponent: Hold L1 + R1 + Cross (X) + Left Stick backward",
+              "xbox": "Behind opponent: Hold LB + RB + A + Left Stick backward",
+              "risk": "Yes"
+            },
+            {
+              "combo": "Forward Jump Throw",
+              "pc": "Hold E or Q + Space + W",
+              "ps5": "Hold L1 or R1 + Cross (X) + Left Stick forward",
+              "xbox": "Hold LB or RB + A + Left Stick forward",
+              "risk": "Yes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "striking",
+      "heading": "Strikes and aerial kicks",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hold both attack buttons, then sweep or flick in the indicated direction for chained hooks and jabs. For Cartwheel and Backflip Kicks, jump with the stick held forward or backward and land feet first. A head-first impact can instantly knock you out."
+        },
+        {
+          "type": "image",
+          "src": "/images/official/half-punch-fire-punch-hero-85be2b483def.webp",
+          "alt": "Fiery punch impact between two fighters",
+          "caption": "Official promotional artwork from the Half Punch Roblox game page."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Learning setting",
+          "text": "Try **1.10x Spin Speed** first. It keeps dropkicks more predictable while you practice orientation and landing."
+        }
+      ]
+    },
+    {
+      "id": "throws",
+      "heading": "Grab and throw moves",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Fence Grapple drives a grabbed opponent into an arena fence and has no listed self-stun risk.",
+            "Suplex Throw requires two-handed grab from behind and can self-stun.",
+            "Forward Jump Throw carries the grabbed opponent forward and can also self-stun."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Grab is locked until you join the official Roblox community and unlock it from Upgrade. The base grab cooldown is 30 seconds."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "question": "How many Half Punch combos are there?",
+              "answer": "The verified source lists seven core PvP combos: two strikes, two aerial kicks, and three grab-based moves."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

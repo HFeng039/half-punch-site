@@ -1,0 +1,13 @@
+{
+  "heading": "Getting started with the test world",
+  "summary": "A fictional walkthrough that exercises all seven semantic blocks.",
+  "sections": [
+    {"id":"basics","heading":"Basics","blocks":[{"type":"paragraph","text":"Open the **test inventory** and read the *sample* item labels."}]},
+    {"id":"checklist","heading":"Checklist","blocks":[{"type":"list","ordered":false,"items":["Confirm the **catalog** links.","Check the [item catalog](/items/) page.","Do not expect unregistered detail links."]}]},
+    {"id":"steps","heading":"Steps","blocks":[{"type":"steps","items":["Open the test catalog.","Filter by `blade`.","Open Copper Blade."]}]},
+    {"id":"stats","heading":"Stats table","blocks":[{"type":"table","columns":[{"key":"label","label":"Label"},{"key":"value","label":"Value"}],"rows":[{"label":"Test damage","value":12},{"label":"Test rarity","value":"Common"},{"label":"Secret stat","value":null}]}]},
+    {"id":"image","heading":"Image","blocks":[{"type":"image","src":"/images/copper-blade.svg","alt":"Simple test illustration of a copper blade","caption":"Generated fixture image"}]},
+    {"id":"warning","heading":"Warning","blocks":[{"type":"callout","tone":"warning","title":"Fixture only","text":"This test data is not factual."}]},
+    {"id":"questions","heading":"Questions","blocks":[{"type":"faq","items":[{"question":"Is this a real game?","answer":"No. This is a template fixture."}]}]}
+  ]
+}

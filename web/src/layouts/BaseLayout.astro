@@ -1,0 +1,103 @@
+---
+import Footer from "../components/Footer.astro";
+import Header from "../components/Header.astro";
+import ConsentBanner from "../components/ConsentBanner.astro";
+import { fullTitle, structuredDataForPage } from "../lib/seo.mjs";
+import { siteConfig, theme } from "../config/site";
+import "../styles/global.css";
+
+interface Props {
+  title: string;
+  description: string;
+  route: string;
+  pages: any[];
+  ogImage?: string | null;
+  publishedAt?: string;
+  updatedAt?: string;
+  content?: any;
+}
+
+const { title, description, route, pages, ogImage } = Astro.props;
+const canonical = siteConfig.siteUrl ? `${siteConfig.siteUrl}${route}` : null;
+const pageTitle = fullTitle(title, siteConfig);
+const ogImageHref = ogImage ?? siteConfig.seo.defaultOgImage;
+const ogImageAbsolute = ogImageHref && siteConfig.siteUrl ? new URL(ogImageHref, siteConfig.siteUrl).href : ogImageHref;
+const fontFaces: any[] = theme.typography.fontFaces;
+const fontFamily = fontFaces[0] ? JSON.stringify(fontFaces[0].family) : "Inter, Avenir Next, Segoe UI";
+const accent = theme.colors.accent;
+const accentChannel = (value: number) => {
+  const channel = value / 255;
+  return channel <= 0.03928 ? channel / 12.92 : ((channel + 0.055) / 1.055) ** 2.4;
+};
+const accentLuminance = 0.2126 * accentChannel(accent[0]) + 0.7152 * accentChannel(accent[1]) + 0.0722 * accentChannel(accent[2]);
+const contrastAgainst = (rgb: number) => (Math.max(rgb, accentLuminance) + 0.05) / (Math.min(rgb, accentLuminance) + 0.05);
+const onAccent = contrastAgainst(1) >= 4.5 || contrastAgainst(1) >= contrastAgainst(0) ? "255 255 255" : "0 0 0";
+const fontFaceCss = fontFaces.map((face) => `@font-face{font-family:"${face.family}";src:url("${face.src}") format("woff2");font-weight:${face.weight};font-style:${face.style};font-display:${face.display};}`).join("");
+const cssVariables = `:root:root{${[
+  ...Object.entries(theme.colors as Record<string, number[]>).map(([name, rgb]) => `--theme-${name}:${rgb.join(" ")}`),
+  `--theme-on-accent:${onAccent}`,
+  `--theme-font-family:${fontFamily}`,
+  `--radius-control:${theme.radius.control}`,
+  `--radius-card:${theme.radius.card}`,
+  `--section-space:${theme.spacing.section}`,
+  `--container-width:${theme.containerWidth}`,
+  `--heading-weight:${theme.typography.headingWeight}`,
+  `--body-weight:${theme.typography.bodyWeight}`,
+  `--scale-small:${theme.typography.scaleSmall}`,
+  `--scale-base:${theme.typography.baseFontSize}`,
+  `--scale-large:${theme.typography.scaleLarge}`,
+].join(";")}}`;
+const measurementId = siteConfig.analytics.gaMeasurementId ?? null;
+const productionUrl = siteConfig.siteUrl ? new URL(siteConfig.siteUrl) : null;
+const structuredData = structuredDataForPage({
+  site: siteConfig,
+  page: {
+    route,
+    seo: { title: pageTitle, description },
+    publishedAt: Astro.props.publishedAt,
+    updatedAt: Astro.props.updatedAt,
+  },
+  content: Astro.props.content ?? null,
+});
+const safeJson = JSON.stringify(structuredData).replaceAll("<", "\\u003c");
+---
+
+<!doctype html>
+<html lang={siteConfig.locale || "en"}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={description} />
+    <meta name="twitter:card" content={siteConfig.seo.twitterCard} />
+    {canonical && <link rel="canonical" href={canonical} />}
+    {theme.assets.favicon && <link rel="icon" href={theme.assets.favicon} />}
+    {theme.assets.icon16 && <link rel="icon" type="image/png" sizes="16x16" href={theme.assets.icon16} />}
+    {theme.assets.icon32 && <link rel="icon" type="image/png" sizes="32x32" href={theme.assets.icon32} />}
+    {theme.assets.appleTouchIcon && <link rel="apple-touch-icon" href={theme.assets.appleTouchIcon} />}
+    {theme.assets.manifest && <link rel="manifest" href={theme.assets.manifest} />}
+    {fontFaces.map((face) => <link rel="preload" href={face.src} as="font" type="font/woff2" crossorigin />)}
+    {fontFaces.length > 0 && <style is:inline set:html={fontFaceCss} />}
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    {canonical && <meta property="og:url" content={canonical} />}
+    {ogImageAbsolute && <meta property="og:image" content={ogImageAbsolute} />}
+    <script is:inline type="application/ld+json" set:html={safeJson} />
+    <style is:inline set:html={cssVariables} />
+  </head>
+  <body class="min-h-screen overflow-x-hidden antialiased">
+    <a class="sr-only focus:not-sr-only focus:absolute focus:left-3 focus:top-3 focus:z-50 focus:bg-raised focus:px-3 focus:py-2" href="#main">Skip to content</a>
+    <Header currentPath={route} pages={pages} />
+    <main id="main">
+      <slot />
+    </main>
+    <Footer pages={pages} siteName={siteConfig.name} showPrivacySettings={Boolean(measurementId)} />
+    <ConsentBanner
+      enabled={Boolean(measurementId && productionUrl)}
+      measurementId={measurementId}
+      productionHostname={productionUrl?.hostname ?? null}
+      storageKey={siteConfig.slug ? `${siteConfig.slug}-consent` : null}
+    />
+  </body>
+</html>

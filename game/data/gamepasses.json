@@ -1,0 +1,322 @@
+{
+  "heading": "Half Punch Gamepasses and Shop Products",
+  "intro": "Prices below were checked on December 3, 2026. Robux prices and availability can change without warning; the page records known price history instead of presenting a purchase recommendation as permanent.",
+  "fields": [
+    {
+      "key": "kind",
+      "label": "Product type",
+      "type": "string",
+      "sortable": true,
+      "filterable": true,
+      "showInList": true
+    },
+    {
+      "key": "price",
+      "label": "Price (Robux)",
+      "type": "number",
+      "unit": "Robux",
+      "sortable": true,
+      "showInList": true
+    },
+    {
+      "key": "availability",
+      "label": "Availability",
+      "type": "string",
+      "sortable": true,
+      "filterable": true,
+      "showInList": true
+    },
+    {
+      "key": "saves",
+      "label": "Saves progress",
+      "type": "boolean",
+      "showInList": true
+    }
+  ],
+  "items": [
+    {
+      "id": "private-server-sandbox",
+      "name": "Private Server Sandbox",
+      "description": "Standard free Roblox private servers are disabled. Grants private sandbox server + top-left '+' Admin Panel (God Mode, Fly, Speed, Size, Body Types, Knockback, Spawn NPCs/Bots). In-game Shop explicitly warns: 'Nothing done there is saved' — cannot farm saved Coins or kills against bots.",
+      "attributes": {
+        "kind": "Permanent gamepass",
+        "price": 39,
+        "availability": "For sale",
+        "saves": false
+      },
+      "obtaining": [
+        "25 R$ (as 'Private Server +') -> 39 R$ (as 'Private Server Sandbox')"
+      ],
+      "sources": [
+        {
+          "label": "Official Roblox game page",
+          "url": "https://www.roblox.com/games/73547227876007/Half-Punch",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "label": "Rolimons game snapshot",
+          "url": "https://www.rolimons.com/game/73547227876007",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "label": "RoTerminal game snapshot",
+          "url": "https://roterminal.co/g/10773149360-half-punch",
+          "verifiedAt": "2026-12-03"
+        }
+      ],
+      "relatedPageIds": [
+        "private-server",
+        "kill-sound-ids",
+        "upgrades"
+      ]
+    },
+    {
+      "id": "kill-ko-custom-sound",
+      "name": "Kill/Ko Custom Sound",
+      "description": "Unlocks custom Roblox Audio Asset ID box in Settings; plays for you and nearby players on KOs and kills.",
+      "attributes": {
+        "kind": "Permanent gamepass",
+        "price": 89,
+        "availability": "For sale",
+        "saves": true
+      },
+      "obtaining": [
+        "Stable at 89 R$"
+      ],
+      "sources": [
+        {
+          "label": "Official Roblox game page",
+          "url": "https://www.roblox.com/games/73547227876007/Half-Punch",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "label": "Rolimons game snapshot",
+          "url": "https://www.rolimons.com/game/73547227876007",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "label": "RoTerminal game snapshot",
+          "url": "https://roterminal.co/g/10773149360-half-punch",
+          "verifiedAt": "2026-12-03"
+        }
+      ],
+      "relatedPageIds": [
+        "private-server",
+        "kill-sound-ids",
+        "upgrades"
+      ]
+    },
+    {
+      "id": "x2-earnings",
+      "name": "X2 Earnings",
+      "description": "Doubles Kill Coins and KO Coins in public/matchmade servers. Note: many older Nov 24–30 fan wikis still display the outdated 249 R$ price.",
+      "attributes": {
+        "kind": "Permanent gamepass",
+        "price": 219,
+        "availability": "For sale",
+        "saves": true
+      },
+      "obtaining": [
+        "249 R$ (Nov 22 – Nov 30) -> 219 R$ (confirmed Dec 2 on Rolimon's & Dec 3 on RoTerminal)"
+      ],
+      "sources": [
+        {
+          "label": "Official Roblox game page",
+          "url": "https://www.roblox.com/games/73547227876007/Half-Punch",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "label": "Rolimons game snapshot",
+          "url": "https://www.rolimons.com/game/73547227876007",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "label": "RoTerminal game snapshot",
+          "url": "https://roterminal.co/g/10773149360-half-punch",
+          "verifiedAt": "2026-12-03"
+        }
+      ],
+      "relatedPageIds": [
+        "private-server",
+        "kill-sound-ids",
+        "upgrades"
+      ]
+    },
+    {
+      "id": "auras",
+      "name": "Auras",
+      "description": "Cosmetic Fire Auras for hands, feet, and full body with 10 selectable colors; zero combat stat bonus.",
+      "attributes": {
+        "kind": "Permanent gamepass",
+        "price": 220,
+        "availability": "For sale",
+        "saves": true
+      },
+      "obtaining": [
+        "90 R$ (early Nov 21 build) -> 220 R$ (current)"
+      ],
+      "sources": [
+        {
+          "label": "Official Roblox game page",
+          "url": "https://www.roblox.com/games/73547227876007/Half-Punch",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "label": "Rolimons game snapshot",
+          "url": "https://www.rolimons.com/game/73547227876007",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "label": "RoTerminal game snapshot",
+          "url": "https://roterminal.co/g/10773149360-half-punch",
+          "verifiedAt": "2026-12-03"
+        }
+      ],
+      "relatedPageIds": [
+        "private-server",
+        "kill-sound-ids",
+        "upgrades"
+      ]
+    },
+    {
+      "id": "permanent-monster",
+      "name": "PERMANENT Monster",
+      "description": "Toggleable Monster form in Settings: custom Monster model, 1.35x body size, and Max Upgrades. Verified gameplay confirms Monsters are NOT invincible (can still be knocked down/stunned). Test the 169 R$ 5-minute product first.",
+      "attributes": {
+        "kind": "Permanent gamepass",
+        "price": 4999,
+        "availability": "For sale",
+        "saves": true
+      },
+      "obtaining": [
+        "Stable at 4,999 R$"
+      ],
+      "sources": [
+        {
+          "label": "Official Roblox game page",
+          "url": "https://www.roblox.com/games/73547227876007/Half-Punch",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "label": "Rolimons game snapshot",
+          "url": "https://www.rolimons.com/game/73547227876007",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "label": "RoTerminal game snapshot",
+          "url": "https://roterminal.co/g/10773149360-half-punch",
+          "verifiedAt": "2026-12-03"
+        }
+      ],
+      "relatedPageIds": [
+        "private-server",
+        "kill-sound-ids",
+        "upgrades"
+      ]
+    },
+    {
+      "id": "invincible-5-min",
+      "name": "INVINCIBLE (5 MIN)",
+      "description": "Immune to knockouts/deaths for 5 minutes.",
+      "attributes": {
+        "kind": "Timed in-game product",
+        "price": 79,
+        "availability": "Stackable time product",
+        "saves": false
+      },
+      "obtaining": [
+        "Purchase from the in-game shop for a five-minute effect."
+      ],
+      "sources": [
+        {
+          "label": "Official Roblox game page",
+          "url": "https://www.roblox.com/games/73547227876007/Half-Punch",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "label": "Rolimons game snapshot",
+          "url": "https://www.rolimons.com/game/73547227876007",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "label": "RoTerminal game snapshot",
+          "url": "https://roterminal.co/g/10773149360-half-punch",
+          "verifiedAt": "2026-12-03"
+        }
+      ],
+      "relatedPageIds": [
+        "private-server",
+        "updates"
+      ]
+    },
+    {
+      "id": "monster-5-min",
+      "name": "MONSTER (5 MIN)",
+      "description": "5-minute trial of Monster model, 1.35x size, and Max Upgrades.",
+      "attributes": {
+        "kind": "Timed in-game product",
+        "price": 169,
+        "availability": "5-minute product",
+        "saves": false
+      },
+      "obtaining": [
+        "Purchase from the in-game shop for a five-minute effect."
+      ],
+      "sources": [
+        {
+          "label": "Official Roblox game page",
+          "url": "https://www.roblox.com/games/73547227876007/Half-Punch",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "label": "Rolimons game snapshot",
+          "url": "https://www.rolimons.com/game/73547227876007",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "label": "RoTerminal game snapshot",
+          "url": "https://roterminal.co/g/10773149360-half-punch",
+          "verifiedAt": "2026-12-03"
+        }
+      ],
+      "relatedPageIds": [
+        "private-server",
+        "updates"
+      ]
+    },
+    {
+      "id": "legs-aura",
+      "name": "Legs Aura",
+      "description": "Superseded by consolidated Auras pass.",
+      "attributes": {
+        "kind": "Retired gamepass",
+        "price": null,
+        "availability": "Off sale",
+        "saves": false
+      },
+      "obtaining": [
+        "Removed from sale on 2026-11-02."
+      ],
+      "sources": [
+        {
+          "label": "Official Roblox game page",
+          "url": "https://www.roblox.com/games/73547227876007/Half-Punch",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "label": "Rolimons game snapshot",
+          "url": "https://www.rolimons.com/game/73547227876007",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "label": "RoTerminal game snapshot",
+          "url": "https://roterminal.co/g/10773149360-half-punch",
+          "verifiedAt": "2026-12-03"
+        }
+      ],
+      "relatedPageIds": [
+        "updates"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "heading": "Example Quest updates",
+  "intro": "Fictional release entries used to test update and event types.",
+  "entries": [
+    {"id":"test-update-one","title":"Fixture update one","type":"update","releasedAt":"2026-12-01","summary":"Adds a fictional test item.","changes":["Adds `Copper Blade`.","Adjusts no real game data."],"sources":[{"label":"Fixture changelog","url":"https://example.com/changelog","verifiedAt":"2026-12-03"}]},
+    {"id":"test-event-one","title":"Fixture event one","type":"event","releasedAt":"2026-12-02","summary":"Runs a fictional test event.","changes":["Displays a test banner."],"sources":[]}
+  ]
+}

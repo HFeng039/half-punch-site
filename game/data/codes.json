@@ -1,0 +1,25 @@
+{
+  "heading": "Half Punch Codes",
+  "intro": "Half Punch does not have a code redemption system. On December 4, 2026, public reference pages reported zero active and zero expired codes. Any site showing working Half Punch codes should be treated with caution.",
+  "codes": [],
+  "redeemSteps": [
+    "Look for a Codes or redemption field in the game's top menus.",
+    "Confirm that no box exists there; the game currently has no code system.",
+    "Ignore prompts to enter Kill Sound IDs as codes. Those are paid Roblox audio asset IDs."
+  ],
+  "faq": [
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "Does Half Punch have codes?",
+          "answer": "No. The verified check on December 4, 2026 found no redemption system and no active or expired codes."
+        },
+        {
+          "question": "Can a Kill Sound ID unlock rewards?",
+          "answer": "No. Kill Sound IDs are audio assets used with the 89 Robux custom sound pass. They do not redeem Coins or items."
+        }
+      ]
+    }
+  ]
+}

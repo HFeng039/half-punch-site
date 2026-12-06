@@ -1,0 +1,16 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import DevSetupStatus from "../components/DevSetupStatus.astro";
+import HomeTemplate from "../templates/HomeTemplate.astro";
+import { gameDir, homePage, pages, siteConfig } from "../config/site";
+import { validateContentForPage } from "../lib/content-schema.mjs";
+
+const content = homePage ? validateContentForPage(gameDir, pages, siteConfig, homePage) : null;
+if (import.meta.env.PROD && !homePage) {
+  throw new Error("A production build requires an initialized site and a published home page");
+}
+---
+
+{homePage && content ? <HomeTemplate page={homePage} content={content} pages={pages} /> : (
+  import.meta.env.DEV ? <DevSetupStatus issues={[siteConfig.initialized ? "No published home page is registered in game/pages.json." : "The formal game/site.json is not initialized.", "Run initialization in M3, then register a published home page."]} /> : <BaseLayout title="Setup incomplete" description="This site has no published home page." route="/" pages={pages}><div class="mx-auto max-w-3xl px-4 py-16"><h1 class="text-3xl font-black">Setup incomplete</h1><p class="mt-3">No published home page is configured.</p></div></BaseLayout>
+)}

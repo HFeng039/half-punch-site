@@ -1,0 +1,65 @@
+---
+import InlineText from "./InlineText.astro";
+
+interface Props {
+  block: any;
+}
+
+const { block } = Astro.props;
+const tones: Record<string, string> = {
+  info: "callout tone-info border-accent/40",
+  success: "callout tone-success border-green-500/40",
+  warning: "callout tone-warning border-amber-500/40",
+};
+---
+
+{block.type === "paragraph" && <p class="leading-7"><InlineText nodes={block.text} /></p>}
+{block.type === "list" && (
+  <ul class:list={[!block.ordered && "list-disc", "space-y-2 pl-5"]}>
+{block.items.map((item: string) => <li><InlineText nodes={item} /></li>)}
+  </ul>
+)}
+{block.type === "steps" && (
+  <ol class="grid gap-3">
+    {block.items.map((item: string, index: number) => (
+      <li class="flex gap-3">
+        <span class="step-badge grid size-7 shrink-0 place-items-center rounded-full border border-line text-sm font-bold">{index + 1}</span>
+        <span class="leading-7"><InlineText nodes={item} /></span>
+      </li>
+    ))}
+  </ol>
+)}
+{block.type === "table" && (
+  <div class="table-shell overflow-x-auto">
+    <table class="data-table">
+      <thead><tr>{block.columns.map((column: any) => <th scope="col">{column.label}</th>)}</tr></thead>
+      <tbody>
+        {block.rows.map((row: any) => (
+          <tr>{block.columns.map((column: any) => <td>{row[column.key] ?? "Unknown"}</td>)}</tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+)}
+{block.type === "image" && (
+  <figure class="overflow-hidden rounded-md border border-line">
+    <img src={block.src} alt={block.alt} loading="lazy" decoding="async" class="w-full" />
+    {block.caption && <figcaption class="border-t border-line px-3 py-2 text-sm text-muted">{block.caption}</figcaption>}
+  </figure>
+)}
+{block.type === "callout" && (
+  <aside class:list={["rounded-md border p-4", tones[block.tone]]}>
+    {block.title && <p class="font-bold">{block.title}</p>}
+    <p class="leading-7"><InlineText nodes={block.text} /></p>
+  </aside>
+)}
+{block.type === "faq" && (
+  <div class="grid gap-3">
+    {block.items.map((item: any) => (
+      <details class="panel p-4">
+        <summary class="cursor-pointer font-bold">{item.question}</summary>
+        <p class="mt-3 leading-7"><InlineText nodes={item.answer} /></p>
+      </details>
+    ))}
+  </div>
+)}

@@ -1,0 +1,19 @@
+---
+import { renderInlineMarkdown, serializeInlineNodes } from "../lib/inline-markdown.mjs";
+
+interface InlineNode {
+  type: "text" | "strong" | "em" | "code" | "link";
+  value?: string;
+  href?: string;
+  children?: InlineNode[];
+}
+
+interface Props {
+  nodes: InlineNode[] | string;
+}
+
+const { nodes } = Astro.props;
+const html = typeof nodes === "string" ? renderInlineMarkdown(nodes) : serializeInlineNodes(nodes);
+---
+
+<Fragment set:html={html} />

@@ -1,0 +1,15 @@
+{
+  "heading": "Example Quest test guide",
+  "summary": "This fixture contains explicit test content. It does not describe a real game.",
+  "featuredPageIds": ["getting-started", "items", "codes", "updates"],
+  "sections": [
+    {
+      "id": "how-to-use",
+      "heading": "How to use this fixture",
+      "blocks": [
+        {"type":"paragraph","text":"The **Copper Blade** catalog entry has a registered detail page, while *Hidden Relic* intentionally has none."},
+        {"type":"callout","tone":"info","title":"Test fixture","text":"No claim here is verified game fact."}
+      ]
+    }
+  ]
+}

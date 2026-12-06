@@ -1,0 +1,25 @@
+{
+  "colors": {
+    "surface": "#f1f6f9",
+    "raised": "#ffffff",
+    "line": "#ccd9e1",
+    "ink": "#10222b",
+    "muted": "#526771",
+    "accent": "#e5484d"
+  },
+  "typography": {
+    "baseFontSize": "0.95rem",
+    "scaleSmall": "0.84rem",
+    "scaleLarge": "1.06rem",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "fontFaces": [
+      {"family":"Inter Fixture","src":"/fonts/inter-400.ofl.woff2","weight":400,"style":"normal","display":"swap"},
+      {"family":"Inter Fixture","src":"/fonts/inter-700.ofl.woff2","weight":700,"style":"normal","display":"swap"}
+    ]
+  },
+  "radius": {"control":"0.625rem","card":"1rem"},
+  "spacing": {"section":"2rem"},
+  "containerWidth": "76rem",
+  "assets": {"favicon":"/favicon.svg","appleTouchIcon":null}
+}

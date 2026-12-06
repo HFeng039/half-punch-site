@@ -1,0 +1,15 @@
+---
+interface Props {
+  issues: string[];
+}
+
+const { issues } = Astro.props;
+---
+
+<section class="mx-auto my-10 max-w-3xl rounded-md border border-line bg-raised p-6">
+  <h1 class="text-2xl font-black">Template setup required</h1>
+  <p class="mt-2 text-sm text-muted">This panel appears only in Astro DEV mode when no home page is published.</p>
+  <ul class="mt-4 grid gap-2 text-sm">
+    {issues.map((issue) => <li class="rounded border border-line px-3 py-2">{issue}</li>)}
+  </ul>
+</section>

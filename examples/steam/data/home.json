@@ -1,0 +1,2 @@
+{
+  "heading":"Example Star Protocol test guide","summary":"A separate Steam fixture with explicit fictional content.","featuredPageIds":["missions","ships","updates"],"sections":[{"id":"fixture","heading":"Fixture scope","blocks":[{"type":"paragraph","text":"This fixture tests multi-level [ship library](/library/ships/) routes without a codes page."}]}]}

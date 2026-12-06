@@ -1,0 +1,35 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import InlineText from "../components/InlineText.astro";
+import { pageById } from "../lib/routes.mjs";
+
+interface Props { page: any; content: any; pages: any[]; }
+const { page, content, pages } = Astro.props;
+const { catalog, item } = content;
+const related = item.relatedPageIds.map((id: string) => pageById(pages, id)).filter(Boolean);
+---
+
+<BaseLayout title={page.seo.title} description={page.seo.description} route={page.route} pages={pages} ogImage={page.seo.ogImage} publishedAt={page.publishedAt} updatedAt={page.updatedAt} content={content}>
+  <div class="mx-auto max-w-4xl px-4 py-10">
+    <nav class="text-sm text-muted" aria-label="Breadcrumb">
+      <a href="/" class="font-semibold">Home</a> / <a class="font-semibold" href={page.route}>{catalog.heading}</a> / <span>{item.name}</span>
+    </nav>
+    <h1 class="mt-4 text-3xl font-black sm:text-5xl">{item.name}</h1>
+    {item.description && <p class="mt-4 text-lg leading-8 text-muted"><InlineText nodes={item.description} /></p>}
+    <dl class="panel mt-8 grid gap-4 p-5 sm:grid-cols-2">
+      {catalog.fields.map((field: any) => (
+        <div><dt class="text-sm font-semibold text-muted">{field.label}</dt><dd class="mt-1 font-semibold">{item.attributes?.[field.key] ?? "Unknown"}</dd></div>
+      ))}
+    </dl>
+    {item.image && <img src={item.image} alt={`Image of ${item.name}`} class="mt-8 w-full rounded-md border border-line" />}
+    {item.obtaining && (
+      <section class="mt-8"><h2 class="section-heading">How to obtain</h2><ul class="mt-4 list-disc space-y-2 pl-5">{item.obtaining.map((entry: string) => <li><InlineText nodes={entry} /></li>)}</ul></section>
+    )}
+    {item.sources.length > 0 && (
+      <section class="mt-8"><h2 class="section-heading">Sources</h2><ul class="mt-4 grid gap-2 text-sm">{item.sources.map((source: any) => <li><a class="font-semibold underline" href={source.url} rel="noopener">{source.label}</a></li>)}</ul></section>
+    )}
+    {related.length > 0 && (
+      <section class="mt-8"><h2 class="section-heading">Related pages</h2><div class="mt-4 grid gap-3 sm:grid-cols-2">{related.map((target: any) => <a class="panel p-4 font-semibold" href={target.route}>{target.seo.title}</a>)}</div></section>
+    )}
+  </div>
+</BaseLayout>

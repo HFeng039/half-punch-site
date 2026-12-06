@@ -1,0 +1,24 @@
+.local/
+.cache/
+node_modules/
+dist/
+.astro/
+.env
+.env.*
+.DS_Store
+tmp/
+*.log
+
+# Local research and evidence archives
+half-punch-assets/
+formal_inputs/
+workspace/
+.grk/
+
+# Supplied icon assets used only to build the public favicon set
+favicon_io/
+
+# Raw research inputs
+half-punch-deep-verified-raw-data.json
+keywords.json
+page-plan.json

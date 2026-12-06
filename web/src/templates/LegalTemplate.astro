@@ -1,0 +1,49 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import ContentBlock from "../components/ContentBlock.astro";
+import { siteConfig } from "../config/site";
+
+interface Props { page: any; content: any; pages: any[]; }
+const { page, content, pages } = Astro.props;
+---
+
+<BaseLayout title={page.seo.title} description={page.seo.description} route={page.route} pages={pages} ogImage={page.seo.ogImage} publishedAt={page.publishedAt} updatedAt={page.updatedAt} content={content}>
+  <article class="mx-auto max-w-3xl px-4 py-10">
+    <h1 class="text-3xl font-black sm:text-5xl">{page.seo.title}</h1>
+    {page.type === "about" && (
+      <div class="mt-6 grid gap-5">
+        <p class="text-lg leading-8">{content.introduction}</p>
+        <section><h2 class="section-heading">Scope</h2><ul class="mt-3 list-disc space-y-2 pl-5">{content.contentScope.map((entry: string) => <li>{entry}</li>)}</ul></section>
+        <section><h2 class="section-heading">Editorial policy</h2><p class="mt-3 leading-7">{content.editorialPolicy}</p></section>
+        <p class="text-sm text-muted">This is an unofficial fan site. Game names and trademarks belong to their respective owners.</p>
+        {siteConfig.contact.email && <p class="text-sm text-muted">Send corrections or content questions to the contact page.</p>}
+      </div>
+    )}
+    {page.type === "contact" && (
+      <div class="mt-6 grid gap-5">
+        <p class="text-lg leading-8">Use the contact details below for corrections, content questions, or copyright complaints.</p>
+        <p class="leading-7">This is an independent guide. It is not affiliated with, endorsed by, or officially connected to the game publisher or trademark owner.</p>
+        {siteConfig.contact.email && <p><strong>Email:</strong> <a class="font-semibold underline" href={`mailto:${siteConfig.contact.email}`}>{siteConfig.contact.email}</a></p>}
+        {siteConfig.contact.operatorName && <p><strong>Operator:</strong> {siteConfig.contact.operatorName}</p>}
+        {siteConfig.officialUrl && <p class="min-w-0"><strong>Official game:</strong> <a class="font-semibold underline [overflow-wrap:anywhere]" href={siteConfig.officialUrl} rel="noopener">{siteConfig.officialUrl}</a></p>}
+      </div>
+    )}
+    {page.type === "privacy" && (
+      <div class="mt-6 grid gap-5">
+        <p class="text-lg leading-8">This static site does not provide user accounts or a contact form. Normal static hosting may process technical server logs, and information you send by email is used only to respond to that message.</p>
+        <section><h2 class="section-heading">Analytics</h2>
+          {siteConfig.analytics.gaMeasurementId ? (
+            <div class="mt-3 grid gap-3 leading-7">
+              <p>This site can use Google Analytics 4. Analytics is loaded only on the configured production HTTPS origin and only after you choose Allow in the consent banner.</p>
+              <p>Choosing Deny, leaving consent unset, using a preview or mirror domain, or withdrawing consent prevents analytics loading. Withdrawal also blocks later analytics requests.</p>
+            </div>
+          ) : <p class="mt-3 leading-7">Google Analytics is not configured for this site.</p>}
+        </section>
+        <section><h2 class="section-heading">Your choices</h2><p class="mt-3 leading-7">Use Privacy Settings in the footer when analytics is available to review or withdraw your choice.</p></section>
+        {(content?.supplementalSections ?? []).map((section: any) => (
+          <section id={section.id}><h2 class="section-heading">{section.heading}</h2><div class="mt-4 grid gap-4">{section.blocks.map((block: any) => <ContentBlock block={block} />)}</div></section>
+        ))}
+      </div>
+    )}
+  </article>
+</BaseLayout>

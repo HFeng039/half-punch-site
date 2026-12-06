@@ -1,0 +1,55 @@
+{
+  "heading": "Half Punch wall climbing guide",
+  "summary": "Grab is required before climbing. On PC, use Q or E, hold the hanging hand's mouse button, drag downward, then use Space to vault. On PS5, alternate R1 and Cross while catching higher with L1.",
+  "sections": [
+    {
+      "id": "pc-climb",
+      "heading": "PC climbing loop",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            "Grab the wall with Q or E.",
+            "Hold Click on the hanging arm and drag the mouse downward to pull up.",
+            "Press Space to jump off or climb over.",
+            "Press Ctrl to release a wall hang."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "High-ground safety",
+          "text": "Leave a wall with enough height for a feet-first landing. A head-first dropkick landing can knock you out."
+        }
+      ]
+    },
+    {
+      "id": "console-climb",
+      "heading": "PS5 climbing rhythm",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Start with R1 to grab.",
+            "Release R1 and press Cross at nearly the same time.",
+            "Catch the next hold with L1.",
+            "Keep the movement smooth rather than mashing both buttons."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Xbox uses LB or RB for grabs, but the exact console climbing rhythm was less clearly documented than the verified PS5 loop. Treat Xbox timing as unconfirmed until you test it in-game."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "question": "Why can't I climb a wall?",
+              "answer": "Unlock Grab first, then use the grab input rather than jumping straight into the wall."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

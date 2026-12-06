@@ -1,0 +1,48 @@
+{
+  "colors": {
+    "surface": "#0d111a",
+    "raised": "#141925",
+    "line": "#2a3546",
+    "ink": "#f3f6fc",
+    "muted": "#cbd5e1",
+    "accent": "#56ccf2"
+  },
+  "typography": {
+    "baseFontSize": "1rem",
+    "scaleSmall": "0.875rem",
+    "scaleLarge": "1.125rem",
+    "headingWeight": 800,
+    "bodyWeight": 400,
+    "fontFaces": [
+      {
+        "family": "Inter Fixture",
+        "src": "/fonts/inter-400.ofl.woff2",
+        "weight": 400,
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Inter Fixture",
+        "src": "/fonts/inter-700.ofl.woff2",
+        "weight": 700,
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+    "radius": {
+      "control": "0.375rem",
+      "card": "0.5rem"
+    },
+  "spacing": {
+    "section": "2.5rem"
+  },
+  "containerWidth": "72rem",
+  "assets": {
+    "favicon": "/favicon.ico",
+    "icon16": "/favicon-16x16.png",
+    "icon32": "/favicon-32x32.png",
+    "appleTouchIcon": "/apple-touch-icon.png",
+    "manifest": "/site.webmanifest"
+  }
+}

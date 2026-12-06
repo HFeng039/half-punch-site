@@ -1,0 +1,59 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  detect-site-state:
+    runs-on: ubuntu-latest
+    outputs:
+      initialized: ${{ steps.state.outputs.initialized }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: web/.node-version
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - id: state
+        run: |
+          initialized=$(node -e "const s=require('./game/site.json'); const p=require('./game/pages.json'); process.stdout.write(String(s.initialized === true && Array.isArray(p.pages) && p.pages.some((page) => page.status === 'published' && page.type === 'home')))")
+          echo "initialized=${initialized}" >> "$GITHUB_OUTPUT"
+
+  template:
+    needs: detect-site-state
+    if: needs.detect-site-state.outputs.initialized == 'false'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: web/.node-version
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - run: npm --prefix web ci
+      - run: npm --prefix web run check
+      - run: npm --prefix web run test:unit
+      - run: npm --prefix web run template-check
+      - run: npm --prefix web exec -- playwright install chrome
+      - run: npm --prefix web run test:browser
+
+  initialized-site:
+    needs: detect-site-state
+    if: needs.detect-site-state.outputs.initialized == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: web/.node-version
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - run: npm --prefix web ci
+      - run: npm --prefix web run check
+      - run: npm --prefix web run test:unit
+      - run: npm --prefix web run template-check
+      - run: npm --prefix web exec -- playwright install chrome
+      - run: npm --prefix web run test:site

@@ -1,0 +1,2021 @@
+{
+  "heading": "Half Punch Kill Sound IDs",
+  "intro": "This reference has 50 IDs drawn from Half Punch-specific guides and 30 universal Roblox audio IDs. Fourteen dedicated IDs were cross-verified by more than one source. Roblox can remove or restrict audio at any time, so a listed ID is not a promise that the asset is still playable.",
+  "fields": [
+    {
+      "key": "soundid",
+      "label": "Sound ID",
+      "type": "number",
+      "sortable": true,
+      "showInList": true
+    },
+    {
+      "key": "category",
+      "label": "Category",
+      "type": "string",
+      "sortable": true,
+      "filterable": true,
+      "showInList": true
+    },
+    {
+      "key": "scope",
+      "label": "Scope",
+      "type": "string",
+      "sortable": true,
+      "filterable": true,
+      "showInList": true
+    }
+  ],
+  "items": [
+    {
+      "id": "derpy",
+      "name": "Derpy",
+      "description": "Also titled 'You are Done Laughing' on PGG 2026 TSB list",
+      "attributes": {
+        "soundid": 121667851010639,
+        "category": "Meme",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        },
+        {
+          "label": "Pro Game Guides - 150 The Strongest Battlegrounds Kill Sound IDs (2026)",
+          "url": "https://progameguides.com/roblox/the-strongest-battlegrounds-kill-sound-ids-list-roblox/",
+          "verifiedAt": "2026-02-19"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "clark-scream",
+      "name": "Clark Scream",
+      "description": "Featured Top-5 Popular Half Punch ID on Pro Game Guides",
+      "attributes": {
+        "soundid": 126022739763870,
+        "category": "Loud",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        },
+        {
+          "label": "Pro Game Guides - 50 Half Punch Kill Sound IDs List",
+          "url": "https://progameguides.com/roblox/50-half-punch-kill-sound-ids-list-roblox/",
+          "verifiedAt": "2026-11-28"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "kitten-on-discord-server",
+      "name": "Kitten on Discord Server",
+      "description": "Viral Discord meme clip on Half Punch list",
+      "attributes": {
+        "soundid": 90440784900553,
+        "category": "Meme",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "you-digging-son",
+      "name": "You Digging son?",
+      "description": "Verbatim ID cross-verified in both TechWiser & PGG Half Punch tables",
+      "attributes": {
+        "soundid": 75634214724429,
+        "category": "Meme",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        },
+        {
+          "label": "Pro Game Guides - 50 Half Punch Kill Sound IDs List",
+          "url": "https://progameguides.com/roblox/50-half-punch-kill-sound-ids-list-roblox/",
+          "verifiedAt": "2026-11-28"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "whole-world-laugh",
+      "name": "Whole World Laugh",
+      "description": "Also cross-verified in PGG 2026 TSB list ('Whole Crowd Laughing')",
+      "attributes": {
+        "soundid": 139711563713822,
+        "category": "Meme",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        },
+        {
+          "label": "Pro Game Guides - 150 The Strongest Battlegrounds Kill Sound IDs (2026)",
+          "url": "https://progameguides.com/roblox/the-strongest-battlegrounds-kill-sound-ids-list-roblox/",
+          "verifiedAt": "2026-02-19"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "skibidi",
+      "name": "Skibidi",
+      "description": "Short viral Skibidi meme clip",
+      "attributes": {
+        "soundid": 83142874256382,
+        "category": "Meme",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "that-was-easy",
+      "name": "That Was Easy",
+      "description": "Classic 'That Was Easy' button taunt after a clean KO",
+      "attributes": {
+        "soundid": 112724567462904,
+        "category": "Meme",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "usagi",
+      "name": "Usagi",
+      "description": "Popular anime/Chiikawa sound clip",
+      "attributes": {
+        "soundid": 101591360243916,
+        "category": "Anime",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "zombine-biotics",
+      "name": "Zombine Biotics",
+      "description": "Half-Life Zombine distorted radio line",
+      "attributes": {
+        "soundid": 100069931262844,
+        "category": "Gaming",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "you-just-got-stabbed-by-hex",
+      "name": "You just got Stabbed by Hex",
+      "description": "Verbatim ID cross-verified in both TechWiser & PGG Half Punch tables",
+      "attributes": {
+        "soundid": 8410004134,
+        "category": "Gaming",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        },
+        {
+          "label": "Pro Game Guides - 50 Half Punch Kill Sound IDs List",
+          "url": "https://progameguides.com/roblox/50-half-punch-kill-sound-ids-list-roblox/",
+          "verifiedAt": "2026-11-28"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "you-are-liar-arent-you",
+      "name": "You are Liar? Arent you!",
+      "description": "Verbatim ID cross-verified in both TechWiser & PGG Half Punch tables",
+      "attributes": {
+        "soundid": 105420332404735,
+        "category": "Meme",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        },
+        {
+          "label": "Pro Game Guides - 50 Half Punch Kill Sound IDs List",
+          "url": "https://progameguides.com/roblox/50-half-punch-kill-sound-ids-list-roblox/",
+          "verifiedAt": "2026-11-28"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "baka-cute",
+      "name": "Baka Cute",
+      "description": "Featured Top-5 Popular Half Punch ID on Pro Game Guides",
+      "attributes": {
+        "soundid": 137799035289146,
+        "category": "Anime",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        },
+        {
+          "label": "Pro Game Guides - 50 Half Punch Kill Sound IDs List",
+          "url": "https://progameguides.com/roblox/50-half-punch-kill-sound-ids-list-roblox/",
+          "verifiedAt": "2026-11-28"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "corrupted-woody",
+      "name": "Corrupted Woody",
+      "description": "Highlighted as an editor favorite on Pro Game Guides Half Punch list",
+      "attributes": {
+        "soundid": 100447209856993,
+        "category": "Meme",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        },
+        {
+          "label": "Pro Game Guides - 50 Half Punch Kill Sound IDs List",
+          "url": "https://progameguides.com/roblox/50-half-punch-kill-sound-ids-list-roblox/",
+          "verifiedAt": "2026-11-28"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "it-s-pathetic",
+      "name": "It's pathetic",
+      "description": "Dismissive knockout voice taunt",
+      "attributes": {
+        "soundid": 83916759553051,
+        "category": "Meme",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "deep-down",
+      "name": "Deep Down",
+      "description": "Featured Top-5 Popular Half Punch ID on Pro Game Guides",
+      "attributes": {
+        "soundid": 117543801686847,
+        "category": "Classic",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        },
+        {
+          "label": "Pro Game Guides - 50 Half Punch Kill Sound IDs List",
+          "url": "https://progameguides.com/roblox/50-half-punch-kill-sound-ids-list-roblox/",
+          "verifiedAt": "2026-11-28"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "working-kermit",
+      "name": "Working Kermit",
+      "description": "Funny Kermit skit audio",
+      "attributes": {
+        "soundid": 106170969488043,
+        "category": "Meme",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "w-cat",
+      "name": "W Cat",
+      "description": "Celebratory meme cat KO cue",
+      "attributes": {
+        "soundid": 120441504185352,
+        "category": "Meme",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "zo-clock",
+      "name": "ZO Clock",
+      "description": "Verbatim ID cross-verified in both TechWiser & PGG Half Punch tables",
+      "attributes": {
+        "soundid": 8059653472,
+        "category": "Gaming",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        },
+        {
+          "label": "Pro Game Guides - 50 Half Punch Kill Sound IDs List",
+          "url": "https://progameguides.com/roblox/50-half-punch-kill-sound-ids-list-roblox/",
+          "verifiedAt": "2026-11-28"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "undertale-omega-laugh",
+      "name": "Undertale Omega Laugh",
+      "description": "Omega Flowey maniacal boss laugh",
+      "attributes": {
+        "soundid": 87649837999628,
+        "category": "Gaming",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "azurewrath",
+      "name": "Azurewrath",
+      "description": "Featured #1 Popular Half Punch ID on Pro Game Guides & TechWiser",
+      "attributes": {
+        "soundid": 107377060721156,
+        "category": "Gaming",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        },
+        {
+          "label": "Pro Game Guides - 50 Half Punch Kill Sound IDs List",
+          "url": "https://progameguides.com/roblox/50-half-punch-kill-sound-ids-list-roblox/",
+          "verifiedAt": "2026-11-28"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "blue-velvet",
+      "name": "Blue Velvet",
+      "description": "Smooth retro song contrast on KO",
+      "attributes": {
+        "soundid": 1843977870,
+        "category": "Classic",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "forget-it",
+      "name": "Forget It",
+      "description": "Short dismissive reaction line",
+      "attributes": {
+        "soundid": 106547053462047,
+        "category": "Meme",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "kaffe",
+      "name": "Kaffe",
+      "description": "Highlighted as an editor favorite on Pro Game Guides Half Punch list",
+      "attributes": {
+        "soundid": 89487176815926,
+        "category": "Meme",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        },
+        {
+          "label": "Pro Game Guides - 50 Half Punch Kill Sound IDs List",
+          "url": "https://progameguides.com/roblox/50-half-punch-kill-sound-ids-list-roblox/",
+          "verifiedAt": "2026-11-28"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "lbp",
+      "name": "LBP",
+      "description": "Playful LittleBigPlanet gaming cue",
+      "attributes": {
+        "soundid": 114128799751354,
+        "category": "Gaming",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "plankton",
+      "name": "Plankton",
+      "description": "Highlighted as an editor favorite on Pro Game Guides Half Punch list",
+      "attributes": {
+        "soundid": 75730845492004,
+        "category": "Meme",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        },
+        {
+          "label": "Pro Game Guides - 50 Half Punch Kill Sound IDs List",
+          "url": "https://progameguides.com/roblox/50-half-punch-kill-sound-ids-list-roblox/",
+          "verifiedAt": "2026-11-28"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "musor-drop",
+      "name": "Musor Drop",
+      "description": "Punchy bass/meme drop on KO",
+      "attributes": {
+        "soundid": 117665514139405,
+        "category": "Loud",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "low-quality-cowboy",
+      "name": "Low Quality Cowboy",
+      "description": "Compressed low-quality cowboy meme audio",
+      "attributes": {
+        "soundid": 80011570834966,
+        "category": "Meme",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "rewrite",
+      "name": "Rewrite",
+      "description": "Creepy Sonic/Rewrite gaming audio cue",
+      "attributes": {
+        "soundid": 124525274591099,
+        "category": "Gaming",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "snoring",
+      "name": "Snoring",
+      "description": "Putting knocked-out opponents to sleep—ideal for Half Punch KOs",
+      "attributes": {
+        "soundid": 110110344375165,
+        "category": "Meme",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "the-lord-of-hongyuan",
+      "name": "The Lord of Hongyuan",
+      "description": "Dramatic boss/character voice audio",
+      "attributes": {
+        "soundid": 71769374320659,
+        "category": "Gaming",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "gambare-gambare",
+      "name": "Gambare Gambare",
+      "description": "Featured Top-5 Popular Half Punch ID on Pro Game Guides",
+      "attributes": {
+        "soundid": 97190306708484,
+        "category": "Anime",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        },
+        {
+          "label": "Pro Game Guides - 50 Half Punch Kill Sound IDs List",
+          "url": "https://progameguides.com/roblox/50-half-punch-kill-sound-ids-list-roblox/",
+          "verifiedAt": "2026-11-28"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "he-he-parce-donna",
+      "name": "He He parce donna",
+      "description": "Comedic laughing voice clip",
+      "attributes": {
+        "soundid": 105255132457974,
+        "category": "Meme",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "got-u-waaah",
+      "name": "Got u ! Waaah",
+      "description": "Playful 'got you' yell after landing a combo",
+      "attributes": {
+        "soundid": 101326900795923,
+        "category": "Loud",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "gun-ability-cool",
+      "name": "Gun Ability Cool",
+      "description": "Crisp ability impact sound effect",
+      "attributes": {
+        "soundid": 125602872743403,
+        "category": "Gaming",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "kak-shilukha",
+      "name": "Kak Shilukha",
+      "description": "Short meme clip",
+      "attributes": {
+        "soundid": 111882272975668,
+        "category": "Meme",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "lowtier",
+      "name": "Lowtier",
+      "description": "LowTierGod meme audio clip",
+      "attributes": {
+        "soundid": 114868141445186,
+        "category": "Meme",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "orange-water",
+      "name": "Orange Water",
+      "description": "Absurd meme sound clip",
+      "attributes": {
+        "soundid": 94072167050534,
+        "category": "Meme",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "stop-dribbling-that-ball",
+      "name": "Stop Dribbling That Ball",
+      "description": "Viral comedy skit quote",
+      "attributes": {
+        "soundid": 118405696615259,
+        "category": "Meme",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "sr-pello",
+      "name": "Sr Pello",
+      "description": "Classic Sr Pelo chaotic cartoon scream",
+      "attributes": {
+        "soundid": 135905300176905,
+        "category": "Loud",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "so-insignificant",
+      "name": "So insignificant",
+      "description": "Menacing villain taunt line",
+      "attributes": {
+        "soundid": 90864940563265,
+        "category": "Gaming",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "slapstick-hit",
+      "name": "Slapstick hit",
+      "description": "Goofy cartoon impact SFX—fits Half Punch ragdolls",
+      "attributes": {
+        "soundid": 88444947192455,
+        "category": "Classic",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "oh-yeah-skibidi",
+      "name": "Oh yeah Skibidi",
+      "description": "Alternative Skibidi meme audio",
+      "attributes": {
+        "soundid": 79380241346598,
+        "category": "Meme",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "mickey-kid-squeaking",
+      "name": "Mickey Kid Squeaking",
+      "description": "High-pitched squeaking rage/troll sound",
+      "attributes": {
+        "soundid": 108120722224577,
+        "category": "Loud",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "mario-please",
+      "name": "Mario, Please",
+      "description": "Comedic Mario voice meme",
+      "attributes": {
+        "soundid": 73059764709993,
+        "category": "Gaming",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "you-are-dead",
+      "name": "You are Dead",
+      "description": "Direct 'You are dead' knockout callout",
+      "attributes": {
+        "soundid": 94955640749607,
+        "category": "Gaming",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "tsundere",
+      "name": "Tsundere",
+      "description": "Classic anime tsundere voice line",
+      "attributes": {
+        "soundid": 109255250101540,
+        "category": "Anime",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "tremor-burst",
+      "name": "Tremor Burst",
+      "description": "Heavy Limbus Company tremor impact SFX",
+      "attributes": {
+        "soundid": 115256775498859,
+        "category": "Gaming",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "there-be-treasure",
+      "name": "There be Treasure",
+      "description": "Comedic pirate treasure meme line",
+      "attributes": {
+        "soundid": 128178192496535,
+        "category": "Meme",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "something-italian",
+      "name": "Something Italian",
+      "description": "Comedic Italian riff/meme sound",
+      "attributes": {
+        "soundid": 132483198096638,
+        "category": "Meme",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "swoon-impact",
+      "name": "Swoon Impact",
+      "description": "Heavy crisp impact SFX tailored for brawlers",
+      "attributes": {
+        "soundid": 89180916120651,
+        "category": "Gaming",
+        "scope": "Half Punch dedicated"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "TechWiser - Roblox Half Punch 50 Kill Sound IDs",
+          "url": "https://techwiser.com/roblox-half-punch-kill-sound-ids/",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "brainrot-phonk",
+      "name": "Brainrot Phonk",
+      "description": "2026 viral phonk beat",
+      "attributes": {
+        "soundid": 84584425588608,
+        "category": "Phonk",
+        "scope": "Universal Roblox 2026"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "Pro Game Guides - 70 Roblox Italian Brainrot Song and Music ID Codes (2026)",
+          "url": "https://progameguides.com/roblox/roblox-italian-brainrot-song-and-music-id-codes/",
+          "verifiedAt": "2026-02-17"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "tralalero-tralala-brainrot-phonk",
+      "name": "Tralalero Tralala (Brainrot Phonk)",
+      "description": "2026 Italian brainrot phonk",
+      "attributes": {
+        "soundid": 138118304933431,
+        "category": "Phonk",
+        "scope": "Universal Roblox 2026"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "Pro Game Guides - Roblox Murder Mystery 2 Song ID Codes (2026)",
+          "url": "https://progameguides.com/roblox/roblox-murder-mystery-2-song-id-codes/",
+          "verifiedAt": "2026-10-20"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "tung-tung-tung-sahur-phonk",
+      "name": "Tung Tung Tung Sahur (Phonk)",
+      "description": "2026 rhythmic meme phonk",
+      "attributes": {
+        "soundid": 128438366056581,
+        "category": "Phonk",
+        "scope": "Universal Roblox 2026"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "Pro Game Guides - Roblox Murder Mystery 2 Song ID Codes (2026)",
+          "url": "https://progameguides.com/roblox/roblox-murder-mystery-2-song-id-codes/",
+          "verifiedAt": "2026-10-20"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "roblox-phonk-misutra",
+      "name": "Roblox Phonk (Misutra)",
+      "description": "Edit-style phonk beat",
+      "attributes": {
+        "soundid": 136932193331774,
+        "category": "Phonk",
+        "scope": "Universal Roblox 2026"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "Pro Game Guides - Roblox Murder Mystery 2 Song ID Codes (2026)",
+          "url": "https://progameguides.com/roblox/roblox-murder-mystery-2-song-id-codes/",
+          "verifiedAt": "2026-10-20"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "brazilian-phonk-maxlow",
+      "name": "Brazilian Phonk (Maxlow)",
+      "description": "Heavy bass Brazilian phonk",
+      "attributes": {
+        "soundid": 135862064486942,
+        "category": "Phonk",
+        "scope": "Universal Roblox 2026"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "Pro Game Guides - Roblox Murder Mystery 2 Song ID Codes (2026)",
+          "url": "https://progameguides.com/roblox/roblox-murder-mystery-2-song-id-codes/",
+          "verifiedAt": "2026-10-20"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "psycho-phonk-slay",
+      "name": "Psycho Phonk Slay",
+      "description": "Aggressive PvP phonk",
+      "attributes": {
+        "soundid": 105100211445392,
+        "category": "Phonk",
+        "scope": "Universal Roblox 2026"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "Pro Game Guides - Roblox Murder Mystery 2 Song ID Codes (2026)",
+          "url": "https://progameguides.com/roblox/roblox-murder-mystery-2-song-id-codes/",
+          "verifiedAt": "2026-10-20"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "raw-phonk-energy",
+      "name": "Raw Phonk Energy",
+      "description": "High-energy phonk clip",
+      "attributes": {
+        "soundid": 139815305627554,
+        "category": "Phonk",
+        "scope": "Universal Roblox 2026"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "Pro Game Guides - Roblox Murder Mystery 2 Song ID Codes (2026)",
+          "url": "https://progameguides.com/roblox/roblox-murder-mystery-2-song-id-codes/",
+          "verifiedAt": "2026-10-20"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "i-thought-you-were-strong",
+      "name": "I thought you were strong",
+      "description": "Invincible quote—matches popular Omni-Man Half Punch clips",
+      "attributes": {
+        "soundid": 136221786218148,
+        "category": "Anime",
+        "scope": "Universal Roblox 2026"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "Pro Game Guides - 150 Jujutsu Shenanigans Kill Sound IDs (2026)",
+          "url": "https://progameguides.com/roblox/jujutsu-shenanigans-kill-sound-ids-list-roblox/",
+          "verifiedAt": "2026-10-20"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "sukuna",
+      "name": "Sukuna",
+      "description": "JJK Sukuna audio",
+      "attributes": {
+        "soundid": 106690630503051,
+        "category": "Anime",
+        "scope": "Universal Roblox 2026"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "Pro Game Guides - 150 Jujutsu Shenanigans Kill Sound IDs (2026)",
+          "url": "https://progameguides.com/roblox/jujutsu-shenanigans-kill-sound-ids-list-roblox/",
+          "verifiedAt": "2026-10-20"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "mahito",
+      "name": "Mahito",
+      "description": "JJK Mahito audio",
+      "attributes": {
+        "soundid": 75289240968232,
+        "category": "Anime",
+        "scope": "Universal Roblox 2026"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "Pro Game Guides - 150 Jujutsu Shenanigans Kill Sound IDs (2026)",
+          "url": "https://progameguides.com/roblox/jujutsu-shenanigans-kill-sound-ids-list-roblox/",
+          "verifiedAt": "2026-10-20"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "zawarudo",
+      "name": "Zawarudo",
+      "description": "JoJo time-stop SFX",
+      "attributes": {
+        "soundid": 8762717966,
+        "category": "Anime",
+        "scope": "Universal Roblox 2026"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "Pro Game Guides - 150 Jujutsu Shenanigans Kill Sound IDs (2026)",
+          "url": "https://progameguides.com/roblox/jujutsu-shenanigans-kill-sound-ids-list-roblox/",
+          "verifiedAt": "2026-10-20"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "ara-ara",
+      "name": "Ara Ara",
+      "description": "Popular anime tease clip",
+      "attributes": {
+        "soundid": 8233569802,
+        "category": "Anime",
+        "scope": "Universal Roblox 2026"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "Pro Game Guides - 150 The Strongest Battlegrounds Kill Sound IDs (2026)",
+          "url": "https://progameguides.com/roblox/the-strongest-battlegrounds-kill-sound-ids-list-roblox/",
+          "verifiedAt": "2026-02-19"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "i-have-god-and-anime-on-my-side",
+      "name": "I have God and anime on my side",
+      "description": "Classic viral anime meme",
+      "attributes": {
+        "soundid": 1226918619,
+        "category": "Anime",
+        "scope": "Universal Roblox 2026"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "Pro Game Guides - 150 Jujutsu Shenanigans Kill Sound IDs (2026)",
+          "url": "https://progameguides.com/roblox/jujutsu-shenanigans-kill-sound-ids-list-roblox/",
+          "verifiedAt": "2026-10-20"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "tokyo-ghoul",
+      "name": "Tokyo Ghoul",
+      "description": "Dramatic anime sting",
+      "attributes": {
+        "soundid": 8269391552,
+        "category": "Anime",
+        "scope": "Universal Roblox 2026"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "Pro Game Guides - All Kill Sound ID Codes for Heroes Battlegrounds",
+          "url": "https://progameguides.com/roblox/all-kill-sound-id-codes-for-heroes-battlegrounds-roblox/",
+          "verifiedAt": "2026-09-01"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "drain-pipe",
+      "name": "Drain Pipe",
+      "description": "Infamous falling metal pipe sound",
+      "attributes": {
+        "soundid": 83183602057306,
+        "category": "Loud",
+        "scope": "Universal Roblox 2026"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "Pro Game Guides - 150 The Strongest Battlegrounds Kill Sound IDs (2026)",
+          "url": "https://progameguides.com/roblox/the-strongest-battlegrounds-kill-sound-ids-list-roblox/",
+          "verifiedAt": "2026-02-19"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "ishowspeed",
+      "name": "iShowSpeed",
+      "description": "Streamer rage clip",
+      "attributes": {
+        "soundid": 8888216980,
+        "category": "Loud",
+        "scope": "Universal Roblox 2026"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "Pro Game Guides - 150 Jujutsu Shenanigans Kill Sound IDs (2026)",
+          "url": "https://progameguides.com/roblox/jujutsu-shenanigans-kill-sound-ids-list-roblox/",
+          "verifiedAt": "2026-10-20"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "man-shut-up",
+      "name": "Man, Shut Up!",
+      "description": "Loud dismissal taunt",
+      "attributes": {
+        "soundid": 9064673560,
+        "category": "Loud",
+        "scope": "Universal Roblox 2026"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "Pro Game Guides - 150 The Strongest Battlegrounds Kill Sound IDs (2026)",
+          "url": "https://progameguides.com/roblox/the-strongest-battlegrounds-kill-sound-ids-list-roblox/",
+          "verifiedAt": "2026-02-19"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "six-seven-67-meme",
+      "name": "Six Seven / 67 (Meme)",
+      "description": "2026 viral meme audio",
+      "attributes": {
+        "soundid": 131231990268449,
+        "category": "Meme",
+        "scope": "Universal Roblox 2026"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "Pro Game Guides - Roblox Murder Mystery 2 Song ID Codes (2026)",
+          "url": "https://progameguides.com/roblox/roblox-murder-mystery-2-song-id-codes/",
+          "verifiedAt": "2026-10-20"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "freakbob-meme-song",
+      "name": "FREAKBOB (Meme Song)",
+      "description": "Viral Freakbob meme audio",
+      "attributes": {
+        "soundid": 133170570098799,
+        "category": "Meme",
+        "scope": "Universal Roblox 2026"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "Pro Game Guides - Roblox Murder Mystery 2 Song ID Codes (2026)",
+          "url": "https://progameguides.com/roblox/roblox-murder-mystery-2-song-id-codes/",
+          "verifiedAt": "2026-10-20"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "i-am-steve",
+      "name": "I am Steve",
+      "description": "Deadpan movie meme quote",
+      "attributes": {
+        "soundid": 105101770611803,
+        "category": "Meme",
+        "scope": "Universal Roblox 2026"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "Pro Game Guides - 150 The Strongest Battlegrounds Kill Sound IDs (2026)",
+          "url": "https://progameguides.com/roblox/the-strongest-battlegrounds-kill-sound-ids-list-roblox/",
+          "verifiedAt": "2026-02-19"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "i-will-send-you-to-jesus",
+      "name": "I will send you to Jesus",
+      "description": "Steven He roast clip",
+      "attributes": {
+        "soundid": 8223869886,
+        "category": "Meme",
+        "scope": "Universal Roblox 2026"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "Pro Game Guides - 150 The Strongest Battlegrounds Kill Sound IDs (2026)",
+          "url": "https://progameguides.com/roblox/the-strongest-battlegrounds-kill-sound-ids-list-roblox/",
+          "verifiedAt": "2026-02-19"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "what-was-that-damage",
+      "name": "What was that Damage!",
+      "description": "Mocking weak punches",
+      "attributes": {
+        "soundid": 7199159152,
+        "category": "Meme",
+        "scope": "Universal Roblox 2026"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "Pro Game Guides - 150 Jujutsu Shenanigans Kill Sound IDs (2026)",
+          "url": "https://progameguides.com/roblox/jujutsu-shenanigans-kill-sound-ids-list-roblox/",
+          "verifiedAt": "2026-10-20"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "you-are-not-that-guy",
+      "name": "You are not That Guy!",
+      "description": "Viral 'you are not that guy' line",
+      "attributes": {
+        "soundid": 7012979460,
+        "category": "Meme",
+        "scope": "Universal Roblox 2026"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "Pro Game Guides - 150 Jujutsu Shenanigans Kill Sound IDs (2026)",
+          "url": "https://progameguides.com/roblox/jujutsu-shenanigans-kill-sound-ids-list-roblox/",
+          "verifiedAt": "2026-10-20"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "discord-call",
+      "name": "Discord Call",
+      "description": "Fake Discord ringtone troll",
+      "attributes": {
+        "soundid": 4548596370,
+        "category": "Meme",
+        "scope": "Universal Roblox 2026"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "Pro Game Guides - All Kill Sound ID Codes for Heroes Battlegrounds",
+          "url": "https://progameguides.com/roblox/all-kill-sound-id-codes-for-heroes-battlegrounds-roblox/",
+          "verifiedAt": "2026-09-01"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "titanfall-kill-sound",
+      "name": "Titanfall Kill Sound",
+      "description": "Ultra-clean FPS kill chime",
+      "attributes": {
+        "soundid": 17296623514,
+        "category": "Gaming",
+        "scope": "Universal Roblox 2026"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "Pro Game Guides - 150 Jujutsu Shenanigans Kill Sound IDs (2026)",
+          "url": "https://progameguides.com/roblox/jujutsu-shenanigans-kill-sound-ids-list-roblox/",
+          "verifiedAt": "2026-10-20"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "insta-kill",
+      "name": "Insta Kill",
+      "description": "Great for one-shot Suplex/Backflip KOs",
+      "attributes": {
+        "soundid": 131961137,
+        "category": "Gaming",
+        "scope": "Universal Roblox 2026"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "Pro Game Guides - 150 Jujutsu Shenanigans Kill Sound IDs (2026)",
+          "url": "https://progameguides.com/roblox/jujutsu-shenanigans-kill-sound-ids-list-roblox/",
+          "verifiedAt": "2026-10-20"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "mission-failed",
+      "name": "Mission Failed",
+      "description": "Call of Duty defeat callout",
+      "attributes": {
+        "soundid": 7361248895,
+        "category": "Gaming",
+        "scope": "Universal Roblox 2026"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "Pro Game Guides - 150 Jujutsu Shenanigans Kill Sound IDs (2026)",
+          "url": "https://progameguides.com/roblox/jujutsu-shenanigans-kill-sound-ids-list-roblox/",
+          "verifiedAt": "2026-10-20"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "mario-death",
+      "name": "Mario Death",
+      "description": "Classic Mario defeat jingle",
+      "attributes": {
+        "soundid": 7361042352,
+        "category": "Gaming",
+        "scope": "Universal Roblox 2026"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "Pro Game Guides - 150 Jujutsu Shenanigans Kill Sound IDs (2026)",
+          "url": "https://progameguides.com/roblox/jujutsu-shenanigans-kill-sound-ids-list-roblox/",
+          "verifiedAt": "2026-10-20"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "windows-xp",
+      "name": "Windows XP",
+      "description": "Windows XP shutdown chime on KO",
+      "attributes": {
+        "soundid": 6345884580,
+        "category": "Classic",
+        "scope": "Universal Roblox 2026"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "Pro Game Guides - 150 The Strongest Battlegrounds Kill Sound IDs (2026)",
+          "url": "https://progameguides.com/roblox/the-strongest-battlegrounds-kill-sound-ids-list-roblox/",
+          "verifiedAt": "2026-02-19"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    },
+    {
+      "id": "welcome-to-the-shadow-realm",
+      "name": "Welcome to the Shadow Realm",
+      "description": "Classic one-shot send-off",
+      "attributes": {
+        "soundid": 7345224995,
+        "category": "Classic",
+        "scope": "Universal Roblox 2026"
+      },
+      "obtaining": [
+        "Buy the permanent Kill/Ko Custom Sound pass, open Settings, and paste only the numeric asset ID."
+      ],
+      "sources": [
+        {
+          "label": "Pro Game Guides - 150 The Strongest Battlegrounds Kill Sound IDs (2026)",
+          "url": "https://progameguides.com/roblox/the-strongest-battlegrounds-kill-sound-ids-list-roblox/",
+          "verifiedAt": "2026-02-19"
+        }
+      ],
+      "relatedPageIds": [
+        "gamepasses",
+        "controls"
+      ]
+    }
+  ]
+}

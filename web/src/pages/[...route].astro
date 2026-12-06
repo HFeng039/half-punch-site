@@ -1,0 +1,44 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import ArticleTemplate from "../templates/ArticleTemplate.astro";
+import CatalogTemplate from "../templates/CatalogTemplate.astro";
+import CatalogDetailTemplate from "../templates/CatalogDetailTemplate.astro";
+import CodesTemplate from "../templates/CodesTemplate.astro";
+import LegalTemplate from "../templates/LegalTemplate.astro";
+import UpdatesTemplate from "../templates/UpdatesTemplate.astro";
+import { customComponents } from "../lib/custom-registry";
+import { gameDir, pages, siteConfig } from "../config/site";
+import { publishedPages } from "../lib/routes.mjs";
+import { validateContentForPage } from "../lib/content-schema.mjs";
+
+export async function getStaticPaths() {
+  return publishedPages(pages)
+    .filter((page: any) => page.route !== "/")
+    .map((page: any) => {
+      if (page.type === "custom" && !customComponents[page.componentId]) {
+        throw new Error(`Registered custom component is missing: ${page.componentId}`);
+      }
+      return page;
+    })
+    .map((page: any) => ({ params: { route: page.route.slice(1, -1) }, props: { page } }));
+}
+
+interface Props { page: any; }
+const { page } = Astro.props;
+const content = validateContentForPage(gameDir, pages, siteConfig, page);
+---
+
+{page.type === "article" && <ArticleTemplate page={page} content={content} pages={pages} />}
+{page.type === "catalog" && <CatalogTemplate page={page} content={content} pages={pages} />}
+{page.type === "catalog-detail" && <CatalogDetailTemplate page={page} content={content} pages={pages} />}
+{page.type === "codes" && <CodesTemplate page={page} content={content} pages={pages} />}
+{page.type === "updates" && <UpdatesTemplate page={page} content={content} pages={pages} />}
+{(page.type === "about" || page.type === "contact" || page.type === "privacy") && <LegalTemplate page={page} content={content} pages={pages} />}
+{page.type === "custom" && (() => {
+  const CustomComponent = customComponents[page.componentId];
+  return (
+    <BaseLayout title={page.seo.title} description={page.seo.description} route={page.route} pages={pages} ogImage={page.seo.ogImage} publishedAt={page.publishedAt} updatedAt={page.updatedAt}>
+      <CustomComponent page={page} />
+    </BaseLayout>
+  );
+})()}

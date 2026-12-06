@@ -1,0 +1,48 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import ContentBlock from "../components/ContentBlock.astro";
+import InlineText from "../components/InlineText.astro";
+
+interface Props { page: any; content: any; pages: any[]; }
+const { page, content, pages } = Astro.props;
+const statusLabels: Record<string, string> = { active: "Active", expired: "Expired", unknown: "Unknown" };
+---
+
+<BaseLayout title={page.seo.title} description={page.seo.description} route={page.route} pages={pages} ogImage={page.seo.ogImage} publishedAt={page.publishedAt} updatedAt={page.updatedAt} content={content}>
+  <div class="mx-auto max-w-5xl px-4 py-10">
+    <h1 class="text-3xl font-black sm:text-5xl">{content.heading}</h1>
+    <p class="mt-4 max-w-3xl text-lg leading-8 text-muted">{content.intro}</p>
+    {content.codes.length === 0 ? (
+      <div class="panel mt-8 p-6"><h2 class="section-heading">No known codes</h2><p class="mt-3">No codes are currently listed here. Use the redemption steps below to check in game.</p></div>
+    ) : (
+      <div class="mt-8 grid gap-4">
+        {content.codes.map((code: any) => (
+          <article class="panel p-5">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <code class="text-lg font-black">{code.code}</code>
+              <span class:list={["status-badge rounded px-2 py-1 text-xs font-bold", code.status === "active" ? "is-active" : code.status === "expired" ? "is-expired" : "is-unknown"]}>{statusLabels[code.status]}</span>
+            </div>
+            {code.reward && <p class="mt-3"><InlineText nodes={code.reward} /></p>}
+            <button type="button" class="copy-button mt-4" data-code={code.code} aria-label={`Copy code ${code.code}`}>Copy</button>
+          </article>
+        ))}
+      </div>
+    )}
+    <section class="mt-10"><h2 class="section-heading">How to redeem</h2><ol class="mt-5 grid gap-3">{content.redeemSteps.map((step: string, index: number) => <li class="flex gap-3"><span class="step-badge grid size-7 shrink-0 place-items-center rounded-full border border-line text-sm font-bold">{index + 1}</span><span><InlineText nodes={step} /></span></li>)}</ol></section>
+    {content.faq.length > 0 && <section class="mt-10"><h2 class="section-heading">FAQ</h2><div class="mt-5 grid gap-4">{content.faq.map((block: any) => <ContentBlock block={block} />)}</div></section>}
+  </div>
+  <script>
+    document.querySelectorAll<HTMLButtonElement>("[data-code]").forEach((button) => {
+      button.addEventListener("click", async () => {
+        const code = button.dataset.code;
+        if (!code) return;
+        const copied = navigator.clipboard
+          ? navigator.clipboard.writeText(code).then(() => true).catch(() => false)
+          : Promise.resolve(false);
+        const settled = await Promise.race([copied, new Promise((resolve) => setTimeout(() => resolve(false), 150))]);
+        button.textContent = settled ? "Copied" : "Press Ctrl+C";
+        window.setTimeout(() => { button.textContent = "Copy"; }, 1600);
+      });
+    });
+  </script>
+</BaseLayout>

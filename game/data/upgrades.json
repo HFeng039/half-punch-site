@@ -1,0 +1,346 @@
+{
+  "heading": "Half Punch Upgrades",
+  "intro": "Half Punch has eight upgrade lines. Speed, Energy, and Jump have publicly confirmed caps. The other cap values were not documented in public sources as of December 4, 2026, so they stay Unknown rather than being estimated.",
+  "fields": [
+    {
+      "key": "base",
+      "label": "Base value",
+      "type": "string",
+      "sortable": true,
+      "showInList": true
+    },
+    {
+      "key": "max",
+      "label": "Max level",
+      "type": "number",
+      "sortable": true,
+      "showInList": true
+    },
+    {
+      "key": "currency",
+      "label": "Currency",
+      "type": "string",
+      "filterable": true,
+      "showInList": true
+    },
+    {
+      "key": "pricing",
+      "label": "Known pricing",
+      "type": "string",
+      "showInList": false
+    },
+    {
+      "key": "confirmation",
+      "label": "Confirmation",
+      "type": "string",
+      "filterable": true,
+      "showInList": true
+    }
+  ],
+  "items": [
+    {
+      "id": "speed",
+      "name": "Speed",
+      "description": "Lv1: 125 Coins or 25 R$; Lv3-4 snapshot: 35 R$",
+      "attributes": {
+        "base": "x1.00",
+        "max": 10,
+        "currency": "Coins or Robux",
+        "pricing": "Lv1: 125 Coins or 25 R$; Lv3-4 snapshot: 35 R$",
+        "confirmation": "verified"
+      },
+      "obtaining": [
+        "Press V on PC, use the PS5 touchpad, or tap the menu on mobile, then open Upgrade.",
+        "Use Coins when available; Height is Robux-only.",
+        "Adjust an upgraded stat downward in Settings without losing its purchased level."
+      ],
+      "sources": [
+        {
+          "label": "Official Roblox game page",
+          "url": "https://www.roblox.com/games/73547227876007/Half-Punch",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "label": "Rolimons game snapshot",
+          "url": "https://www.rolimons.com/game/73547227876007",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "label": "RoTerminal game snapshot",
+          "url": "https://roterminal.co/g/10773149360-half-punch",
+          "verifiedAt": "2026-12-03"
+        }
+      ],
+      "relatedPageIds": [
+        "how-to-grab",
+        "gamepasses"
+      ]
+    },
+    {
+      "id": "energy",
+      "name": "Energy",
+      "description": "Lv1: 125 Coins or 25 R$; Lv3-4 snapshot: 35 R$",
+      "attributes": {
+        "base": "x1.00",
+        "max": 10,
+        "currency": "Coins or Robux",
+        "pricing": "Lv1: 125 Coins or 25 R$; Lv3-4 snapshot: 35 R$",
+        "confirmation": "verified"
+      },
+      "obtaining": [
+        "Press V on PC, use the PS5 touchpad, or tap the menu on mobile, then open Upgrade.",
+        "Use Coins when available; Height is Robux-only.",
+        "Adjust an upgraded stat downward in Settings without losing its purchased level."
+      ],
+      "sources": [
+        {
+          "label": "Official Roblox game page",
+          "url": "https://www.roblox.com/games/73547227876007/Half-Punch",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "label": "Rolimons game snapshot",
+          "url": "https://www.rolimons.com/game/73547227876007",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "label": "RoTerminal game snapshot",
+          "url": "https://roterminal.co/g/10773149360-half-punch",
+          "verifiedAt": "2026-12-03"
+        }
+      ],
+      "relatedPageIds": [
+        "how-to-grab",
+        "gamepasses"
+      ]
+    },
+    {
+      "id": "jump-jump-force",
+      "name": "Jump (Jump Force)",
+      "description": "Lv1: 125 Coins or 25 R$; Lv3-4 snapshot: 35 R$",
+      "attributes": {
+        "base": "x0.85",
+        "max": 5,
+        "currency": "Coins or Robux",
+        "pricing": "Lv1: 125 Coins or 25 R$; Lv3-4 snapshot: 35 R$",
+        "confirmation": "verified"
+      },
+      "obtaining": [
+        "Press V on PC, use the PS5 touchpad, or tap the menu on mobile, then open Upgrade.",
+        "Use Coins when available; Height is Robux-only.",
+        "Adjust an upgraded stat downward in Settings without losing its purchased level."
+      ],
+      "sources": [
+        {
+          "label": "Official Roblox game page",
+          "url": "https://www.roblox.com/games/73547227876007/Half-Punch",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "label": "Rolimons game snapshot",
+          "url": "https://www.rolimons.com/game/73547227876007",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "label": "RoTerminal game snapshot",
+          "url": "https://roterminal.co/g/10773149360-half-punch",
+          "verifiedAt": "2026-12-03"
+        }
+      ],
+      "relatedPageIds": [
+        "how-to-grab",
+        "gamepasses"
+      ]
+    },
+    {
+      "id": "height",
+      "name": "Height",
+      "description": "No current price curve is available.",
+      "attributes": {
+        "base": "+0.00 stud",
+        "max": null,
+        "currency": "Robux only (confirmed by halfpunch.site)",
+        "pricing": "Unknown",
+        "confirmation": "base and robux only verified cap unconfirmed"
+      },
+      "obtaining": [
+        "Press V on PC, use the PS5 touchpad, or tap the menu on mobile, then open Upgrade.",
+        "Use Coins when available; Height is Robux-only.",
+        "Adjust an upgraded stat downward in Settings without losing its purchased level."
+      ],
+      "sources": [
+        {
+          "label": "Official Roblox game page",
+          "url": "https://www.roblox.com/games/73547227876007/Half-Punch",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "label": "Rolimons game snapshot",
+          "url": "https://www.rolimons.com/game/73547227876007",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "label": "RoTerminal game snapshot",
+          "url": "https://roterminal.co/g/10773149360-half-punch",
+          "verifiedAt": "2026-12-03"
+        }
+      ],
+      "relatedPageIds": [
+        "how-to-grab",
+        "gamepasses"
+      ]
+    },
+    {
+      "id": "damage",
+      "name": "Damage",
+      "description": "Entry snapshot: 25 R$; Lv3-4 snapshot: 35 R$ (Coin curve unconfirmed)",
+      "attributes": {
+        "base": "x1.00",
+        "max": null,
+        "currency": "Coins or Robux",
+        "pricing": "Entry snapshot: 25 R$; Lv3-4 snapshot: 35 R$ (Coin curve unconfirmed)",
+        "confirmation": "base verified cap unconfirmed"
+      },
+      "obtaining": [
+        "Press V on PC, use the PS5 touchpad, or tap the menu on mobile, then open Upgrade.",
+        "Use Coins when available; Height is Robux-only.",
+        "Adjust an upgraded stat downward in Settings without losing its purchased level."
+      ],
+      "sources": [
+        {
+          "label": "Official Roblox game page",
+          "url": "https://www.roblox.com/games/73547227876007/Half-Punch",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "label": "Rolimons game snapshot",
+          "url": "https://www.rolimons.com/game/73547227876007",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "label": "RoTerminal game snapshot",
+          "url": "https://roterminal.co/g/10773149360-half-punch",
+          "verifiedAt": "2026-12-03"
+        }
+      ],
+      "relatedPageIds": [
+        "how-to-grab",
+        "gamepasses"
+      ]
+    },
+    {
+      "id": "strength",
+      "name": "Strength",
+      "description": "Entry snapshot: 25 R$; Lv3-4 snapshot: 35 R$ (Coin curve unconfirmed)",
+      "attributes": {
+        "base": "1.00",
+        "max": null,
+        "currency": "Coins or Robux",
+        "pricing": "Entry snapshot: 25 R$; Lv3-4 snapshot: 35 R$ (Coin curve unconfirmed)",
+        "confirmation": "base verified cap unconfirmed"
+      },
+      "obtaining": [
+        "Press V on PC, use the PS5 touchpad, or tap the menu on mobile, then open Upgrade.",
+        "Use Coins when available; Height is Robux-only.",
+        "Adjust an upgraded stat downward in Settings without losing its purchased level."
+      ],
+      "sources": [
+        {
+          "label": "Official Roblox game page",
+          "url": "https://www.roblox.com/games/73547227876007/Half-Punch",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "label": "Rolimons game snapshot",
+          "url": "https://www.rolimons.com/game/73547227876007",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "label": "RoTerminal game snapshot",
+          "url": "https://roterminal.co/g/10773149360-half-punch",
+          "verifiedAt": "2026-12-03"
+        }
+      ],
+      "relatedPageIds": [
+        "how-to-grab",
+        "gamepasses"
+      ]
+    },
+    {
+      "id": "grab-strength",
+      "name": "Grab Strength",
+      "description": "Nov 22 snapshot: 25 KO or 20 R$ (early build); Entry/Lv3-4 catalog snapshot: 25 R$ / 35 R$",
+      "attributes": {
+        "base": "x0.60",
+        "max": null,
+        "currency": "Coins or Robux",
+        "pricing": "Nov 22 snapshot: 25 KO or 20 R$ (early build); Entry/Lv3-4 catalog snapshot: 25 R$ / 35 R$",
+        "confirmation": "base verified cap unconfirmed"
+      },
+      "obtaining": [
+        "Press V on PC, use the PS5 touchpad, or tap the menu on mobile, then open Upgrade.",
+        "Use Coins when available; Height is Robux-only.",
+        "Adjust an upgraded stat downward in Settings without losing its purchased level."
+      ],
+      "sources": [
+        {
+          "label": "Official Roblox game page",
+          "url": "https://www.roblox.com/games/73547227876007/Half-Punch",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "label": "Rolimons game snapshot",
+          "url": "https://www.rolimons.com/game/73547227876007",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "label": "RoTerminal game snapshot",
+          "url": "https://roterminal.co/g/10773149360-half-punch",
+          "verifiedAt": "2026-12-03"
+        }
+      ],
+      "relatedPageIds": [
+        "how-to-grab",
+        "gamepasses"
+      ]
+    },
+    {
+      "id": "grab-cooldown",
+      "name": "Grab Cooldown",
+      "description": "Nov 22 snapshot: 25 KO or 20 R$ (early build); current Coin curve unconfirmed",
+      "attributes": {
+        "base": "30.0 s",
+        "max": null,
+        "currency": "Coins or Robux",
+        "pricing": "Nov 22 snapshot: 25 KO or 20 R$ (early build); current Coin curve unconfirmed",
+        "confirmation": "base verified cap unconfirmed"
+      },
+      "obtaining": [
+        "Press V on PC, use the PS5 touchpad, or tap the menu on mobile, then open Upgrade.",
+        "Use Coins when available; Height is Robux-only.",
+        "Adjust an upgraded stat downward in Settings without losing its purchased level."
+      ],
+      "sources": [
+        {
+          "label": "Official Roblox game page",
+          "url": "https://www.roblox.com/games/73547227876007/Half-Punch",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "label": "Rolimons game snapshot",
+          "url": "https://www.rolimons.com/game/73547227876007",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "label": "RoTerminal game snapshot",
+          "url": "https://roterminal.co/g/10773149360-half-punch",
+          "verifiedAt": "2026-12-03"
+        }
+      ],
+      "relatedPageIds": [
+        "how-to-grab",
+        "gamepasses"
+      ]
+    }
+  ]
+}

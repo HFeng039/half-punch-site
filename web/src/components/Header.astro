@@ -1,0 +1,70 @@
+---
+import { navigationFor } from "../lib/routes.mjs";
+import { siteConfig } from "../config/site";
+
+interface Props {
+  currentPath: string;
+  pages: any[];
+}
+
+const { currentPath, pages } = Astro.props;
+const primary = navigationFor(pages, "header");
+const guides = navigationFor(pages, "header-guides");
+const isActive = (route: string) => currentPath === route;
+const controlsIndex = primary.findIndex((entry: any) => entry.route === "/controls/");
+const primaryBeforeGuides = controlsIndex >= 0 ? primary.slice(0, controlsIndex + 1) : primary;
+const primaryAfterGuides = controlsIndex >= 0 ? primary.slice(controlsIndex + 1) : [];
+---
+
+<header class="site-header sticky top-0 z-40">
+  <div class="mx-auto flex min-h-16 max-w-6xl items-center justify-between gap-3 px-4 py-2">
+    <a href="/" class="site-menu-link text-lg font-black tracking-normal">{siteConfig.shortName || siteConfig.name}</a>
+    <nav class="hidden items-center gap-1 lg:flex" aria-label="Primary">
+      {primaryBeforeGuides.map((entry: any) => (
+        <a
+          href={entry.route}
+          aria-current={isActive(entry.route) ? "page" : undefined}
+          class:list={["site-nav-link rounded px-3 py-2 text-sm font-semibold", isActive(entry.route) ? "is-active" : ""]}
+        >{entry.label}</a>
+      ))}
+      {guides.length > 0 && (
+        <details class="relative" data-guides-menu>
+          <summary class="site-menu-summary cursor-pointer list-none rounded px-3 py-2 text-sm font-semibold">Guides</summary>
+          <nav class="site-menu-panel absolute right-0 top-12 w-56 rounded border border-line p-2" aria-label="Guides">
+            {guides.map((entry: any) => (
+              <a href={entry.route} class="site-menu-link block rounded px-3 py-2 text-sm font-semibold">{entry.label}</a>
+            ))}
+          </nav>
+        </details>
+      )}
+      {primaryAfterGuides.map((entry: any) => (
+        <a
+          href={entry.route}
+          aria-current={isActive(entry.route) ? "page" : undefined}
+          class:list={["site-nav-link rounded px-3 py-2 text-sm font-semibold", isActive(entry.route) ? "is-active" : ""]}
+        >{entry.label}</a>
+      ))}
+    </nav>
+    <details class="relative lg:hidden" data-mobile-menu>
+      <summary class="site-menu-summary grid size-10 place-items-center rounded border border-line" aria-label="Open navigation menu">☰</summary>
+      <nav class="site-menu-panel absolute right-0 top-12 w-64 rounded border border-line p-2" aria-label="Mobile navigation">
+        {primaryBeforeGuides.map((entry: any) => (
+          <a href={entry.route} class:list={["site-menu-link block rounded px-3 py-2 font-semibold", isActive(entry.route) ? "text-accent" : ""]} aria-current={isActive(entry.route) ? "page" : undefined}>{entry.label}</a>
+        ))}
+        {guides.length > 0 && (
+          <details class="relative" data-guides-menu>
+            <summary class="site-menu-summary cursor-pointer list-none rounded px-3 py-2 font-semibold">Guides</summary>
+            <nav class="site-menu-panel absolute right-0 top-10 w-56 rounded border border-line p-2" aria-label="Guides mobile">
+              {guides.map((entry: any) => (
+                <a href={entry.route} class="site-menu-link block rounded px-3 py-2 text-sm font-semibold">{entry.label}</a>
+              ))}
+            </nav>
+          </details>
+        )}
+        {primaryAfterGuides.map((entry: any) => (
+          <a href={entry.route} class:list={["site-menu-link block rounded px-3 py-2 font-semibold", isActive(entry.route) ? "text-accent" : ""]} aria-current={isActive(entry.route) ? "page" : undefined}>{entry.label}</a>
+        ))}
+      </nav>
+    </details>
+  </div>
+</header>

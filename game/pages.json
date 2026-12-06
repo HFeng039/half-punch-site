@@ -1,0 +1,390 @@
+{
+  "pages": [
+    {
+      "id": "home",
+      "route": "/",
+      "type": "home",
+      "status": "published",
+      "dataFile": "home.json",
+      "publishedAt": "2026-12-05",
+      "updatedAt": "2026-12-06",
+      "seo": {
+        "title": "Half Punch (Roblox) Guide: Controls, Combos, Kill Sound IDs & Codes",
+        "description": "Verified Half Punch Roblox guide with PC, console and mobile controls, all 7 combos, Kill Sound IDs, upgrade caps and current codes status."
+      },
+      "navigation": [
+        {
+          "placement": "header",
+          "label": "Home",
+          "order": 10
+        },
+        {
+          "placement": "footer",
+          "label": "Home",
+          "order": 10
+        }
+      ]
+    },
+    {
+      "id": "controls",
+      "route": "/controls/",
+      "type": "article",
+      "status": "published",
+      "dataFile": "controls.json",
+      "publishedAt": "2026-12-05",
+      "updatedAt": "2026-12-06",
+      "seo": {
+        "title": "Half Punch Controls for PC, PS5, Xbox & Mobile",
+        "description": "Learn Half Punch controls on PC, PS5, Xbox and mobile, including crossed mouse hands, grab buttons, wall climbing, respawns, Spin Speed and the mobile HUD."
+      },
+      "navigation": [
+        {
+          "placement": "header",
+          "label": "Controls",
+          "order": 20
+        },
+        {
+          "placement": "footer",
+          "label": "Controls",
+          "order": 20
+        }
+      ]
+    },
+    {
+      "id": "kill-sound-ids",
+      "route": "/kill-sound-ids/",
+      "type": "catalog",
+      "status": "published",
+      "dataFile": "kill-sound-ids.json",
+      "publishedAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "seo": {
+        "title": "Half Punch Kill Sound IDs: Search 80 Roblox Audio IDs",
+        "description": "Search 50 Half Punch kill sound IDs and 30 universal Roblox audio IDs, then equip a numeric ID with the 89 Robux Kill/Ko Custom Sound pass."
+      },
+      "navigation": [
+        {
+          "placement": "header",
+          "label": "Kill Sound IDs",
+          "order": 30
+        },
+        {
+          "placement": "footer",
+          "label": "Kill Sound IDs",
+          "order": 30
+        }
+      ]
+    },
+    {
+      "id": "combos",
+      "route": "/combos/",
+      "type": "article",
+      "status": "published",
+      "dataFile": "combos.json",
+      "publishedAt": "2026-12-05",
+      "updatedAt": "2026-12-06",
+      "seo": {
+        "title": "Half Punch Combos: All 7 Moves & Inputs",
+        "description": "See all seven Half Punch combos with PC, PS5 and Xbox inputs, grab requirements, self-stun risks and safer aerial landing settings."
+      },
+      "navigation": [
+        {
+          "placement": "header-guides",
+          "label": "Combos",
+          "order": 10
+        },
+        {
+          "placement": "footer",
+          "label": "Combos",
+          "order": 60
+        }
+      ]
+    },
+    {
+      "id": "how-to-grab",
+      "route": "/how-to-grab/",
+      "type": "article",
+      "status": "published",
+      "dataFile": "how-to-grab.json",
+      "publishedAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "seo": {
+        "title": "How to Grab in Half Punch: Unlock & Buttons",
+        "description": "Unlock Grab in Half Punch by liking the game and joining its official Roblox community, then use PC, PS5, Xbox and mobile grab controls."
+      },
+      "navigation": [
+        {
+          "placement": "header-guides",
+          "label": "Grab",
+          "order": 20
+        },
+        {
+          "placement": "footer",
+          "label": "How to Grab",
+          "order": 70
+        }
+      ]
+    },
+    {
+      "id": "private-server",
+      "route": "/private-server/",
+      "type": "article",
+      "status": "published",
+      "dataFile": "private-server.json",
+      "publishedAt": "2026-12-05",
+      "updatedAt": "2026-12-06",
+      "seo": {
+        "title": "Half Punch Private Server: Price, Bots & Saving",
+        "description": "The 39 Robux Half Punch private sandbox adds God Mode, bots and admin tools, but nothing done there saves. See what the paid server can and cannot do."
+      },
+      "navigation": [
+        {
+          "placement": "header-guides",
+          "label": "Private Server",
+          "order": 40
+        },
+        {
+          "placement": "footer",
+          "label": "Private Server",
+          "order": 90
+        }
+      ]
+    },
+    {
+      "id": "codes",
+      "route": "/codes/",
+      "type": "codes",
+      "status": "published",
+      "dataFile": "codes.json",
+      "publishedAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "seo": {
+        "title": "Half Punch Codes: Current Redemption Status",
+        "description": "Half Punch has no code redemption system and no active or expired codes as of December 4, 2026. Avoid fake codes and Kill Sound ID confusion."
+      },
+      "navigation": [
+        {
+          "placement": "header",
+          "label": "Codes",
+          "order": 40
+        },
+        {
+          "placement": "footer",
+          "label": "Codes",
+          "order": 40
+        }
+      ]
+    },
+    {
+      "id": "upgrades",
+      "route": "/upgrades/",
+      "type": "catalog",
+      "status": "published",
+      "dataFile": "upgrades.json",
+      "publishedAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "seo": {
+        "title": "Half Punch Upgrades: All 8 Stats & Known Caps",
+        "description": "Compare all eight Half Punch upgrades, including Speed cap 10, Energy cap 10, Jump cap 5, Robux-only Height and confirmed or unknown pricing."
+      },
+      "navigation": [
+        {
+          "placement": "header-guides",
+          "label": "Upgrades",
+          "order": 30
+        },
+        {
+          "placement": "footer",
+          "label": "Upgrades",
+          "order": 80
+        }
+      ]
+    },
+    {
+      "id": "discord",
+      "route": "/discord/",
+      "type": "article",
+      "status": "published",
+      "dataFile": "discord.json",
+      "publishedAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "seo": {
+        "title": "Half Punch Discord & Official Roblox Community",
+        "description": "Join the official Big G Studio Roblox community for Grab, and see why the active 11,000-member Half Punch Discord is not linked as official."
+      },
+      "navigation": [
+        {
+          "placement": "header-guides",
+          "label": "Discord",
+          "order": 60
+        },
+        {
+          "placement": "footer",
+          "label": "Discord",
+          "order": 110
+        }
+      ]
+    },
+    {
+      "id": "gamepasses",
+      "route": "/gamepasses/",
+      "type": "catalog",
+      "status": "published",
+      "dataFile": "gamepasses.json",
+      "publishedAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "seo": {
+        "title": "Half Punch Gamepasses, Prices & Timed Products",
+        "description": "Browse checked Half Punch gamepasses and timed products, including X2 Earnings, Kill Sound, Auras, Monster, sandbox bots and the retired Legs Aura."
+      },
+      "navigation": [
+        {
+          "placement": "header",
+          "label": "Gamepasses",
+          "order": 50
+        },
+        {
+          "placement": "footer",
+          "label": "Gamepasses",
+          "order": 50
+        }
+      ]
+    },
+    {
+      "id": "updates",
+      "route": "/updates/",
+      "type": "updates",
+      "status": "published",
+      "dataFile": "updates.json",
+      "publishedAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "seo": {
+        "title": "Half Punch Updates & Silent Change Timeline",
+        "description": "Track verified Half Punch launch, downtime, Monster, economy and X2 price changes through the silent Studio update on December 3, 2026."
+      },
+      "navigation": [
+        {
+          "placement": "header-guides",
+          "label": "Updates",
+          "order": 50
+        },
+        {
+          "placement": "footer",
+          "label": "Updates",
+          "order": 100
+        }
+      ]
+    },
+    {
+      "id": "climbing-guide",
+      "route": "/climbing-guide/",
+      "type": "article",
+      "status": "published",
+      "dataFile": "climbing-guide.json",
+      "publishedAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "seo": {
+        "title": "How to Climb Walls in Half Punch",
+        "description": "Climb Half Punch walls after unlocking Grab with the PC drag-and-vault loop or the verified PS5 R1, Cross and L1 rhythm."
+      },
+      "navigation": [
+        {
+          "placement": "header-guides",
+          "label": "Climbing",
+          "order": 70
+        },
+        {
+          "placement": "footer",
+          "label": "Climbing Guide",
+          "order": 120
+        }
+      ]
+    },
+    {
+      "id": "about",
+      "route": "/about/",
+      "type": "about",
+      "status": "published",
+      "dataFile": "about.json",
+      "publishedAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "seo": {
+        "title": "About This Half Punch Guide",
+        "description": "Learn the scope, sources, verification dates and independent editorial policy behind this Half Punch Roblox reference site."
+      },
+      "navigation": [
+        {
+          "placement": "footer",
+          "label": "About",
+          "order": 130
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "route": "/contact/",
+      "type": "contact",
+      "status": "published",
+      "dataFile": null,
+      "publishedAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "seo": {
+        "title": "Contact the Half Punch Guide Team",
+        "description": "Send corrections, fact checks or rights questions about this independent Half Punch guide to the listed editorial contact."
+      },
+      "navigation": [
+        {
+          "placement": "footer",
+          "label": "Contact",
+          "order": 140
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "route": "/privacy/",
+      "type": "privacy",
+      "status": "published",
+      "dataFile": null,
+      "publishedAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "seo": {
+        "title": "Privacy Policy",
+        "description": "Read how this static Half Punch guide handles server logs, email contact, analytics consent, third-party links and future production settings."
+      },
+      "navigation": [
+        {
+          "placement": "footer",
+          "label": "Privacy",
+          "order": 150
+        }
+      ]
+    },
+    {
+      "id": "script-safety",
+      "route": "/scripts/",
+      "type": "article",
+      "status": "draft",
+      "publishedAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "seo": {
+        "title": "Half Punch Scripts: Safety Evidence Check",
+        "description": "This Half Punch scripts page remains unpublished while game-specific cheat, malware and ban evidence is incomplete."
+      },
+      "navigation": []
+    },
+    {
+      "id": "vs-half-sword",
+      "route": "/half-punch-vs-half-sword/",
+      "type": "article",
+      "status": "draft",
+      "publishedAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "seo": {
+        "title": "Half Punch vs Half Sword: Verified Comparison",
+        "description": "A planned Half Punch and Half Sword comparison remains unpublished until independent gameplay and platform evidence is verified."
+      },
+      "navigation": []
+    }
+  ]
+}

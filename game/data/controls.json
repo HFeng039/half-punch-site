@@ -1,0 +1,201 @@
+{
+  "heading": "Half Punch controls on PC, PS5, Xbox, and mobile",
+  "summary": "Half Punch deliberately crosses the PC mouse hands: Left Click raises the right hand and Right Click raises the left. This guide covers punches, guards, grabs, wall climbing, respawns, and mobile HUD buttons.",
+  "sections": [
+    {
+      "id": "pc",
+      "heading": "PC controls",
+      "blocks": [
+        {
+          "type": "callout",
+          "tone": "warning",
+          "title": "Crossed hands",
+          "text": "The official in-game help uses Left Click for the **right** hand and Right Click for the **left** hand. Moving the mouse swings a raised hand."
+        },
+        {
+          "type": "image",
+          "src": "/images/official/half-punch-blue-flame-punch-hero-644e022c79fa.webp",
+          "alt": "Blue flame impact between two fighters",
+          "caption": "Official promotional artwork from the Half Punch Roblox game page."
+        },
+        {
+          "type": "table",
+          "columns": [
+            {
+              "key": "input",
+              "label": "Input"
+            },
+            {
+              "key": "action",
+              "label": "Action"
+            }
+          ],
+          "rows": [
+            {
+              "input": "Left Click",
+              "action": "Raise right hand"
+            },
+            {
+              "input": "Right Click",
+              "action": "Raise left hand"
+            },
+            {
+              "input": "Double Click",
+              "action": "Straight jab"
+            },
+            {
+              "input": "Alt + mouse",
+              "action": "Controlled straight jab"
+            },
+            {
+              "input": "Left + Right Click",
+              "action": "High guard"
+            },
+            {
+              "input": "Q / E",
+              "action": "Grab with left / right hand"
+            },
+            {
+              "input": "F",
+              "action": "Kick"
+            },
+            {
+              "input": "WASD",
+              "action": "Move; hold a direction while downed to recover"
+            },
+            {
+              "input": "Shift",
+              "action": "Toggle sprint"
+            },
+            {
+              "input": "Space",
+              "action": "Jump, vault, or leave a wall"
+            },
+            {
+              "input": "Ctrl",
+              "action": "Crouch or release a wall hang"
+            },
+            {
+              "input": "X",
+              "action": "Swap hands"
+            },
+            {
+              "input": "R",
+              "action": "Toggle lock-on within 25 studs"
+            },
+            {
+              "input": "V",
+              "action": "Free or lock the cursor for menus"
+            },
+            {
+              "input": "G",
+              "action": "Give up; press when knocked down to respawn"
+            },
+            {
+              "input": "H",
+              "action": "Show or hide the help panel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "console",
+      "heading": "PS5 and Xbox controls",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            {
+              "key": "action",
+              "label": "Action"
+            },
+            {
+              "key": "ps5",
+              "label": "PS5"
+            },
+            {
+              "key": "xbox",
+              "label": "Xbox"
+            }
+          ],
+          "rows": [
+            {
+              "action": "Hooks",
+              "ps5": "R2/L2 plus Right Stick sweep",
+              "xbox": "RT/LT plus Right Stick sweep"
+            },
+            {
+              "action": "Jabs",
+              "ps5": "Double-tap R2/L2 or trigger plus stick flick",
+              "xbox": "Double-tap RT/LT or trigger plus stick flick"
+            },
+            {
+              "action": "Guard",
+              "ps5": "Hold R2 + L2",
+              "xbox": "Hold RT + LT"
+            },
+            {
+              "action": "Grab",
+              "ps5": "L1/R1",
+              "xbox": "LB/RB"
+            },
+            {
+              "action": "Jump",
+              "ps5": "Cross",
+              "xbox": "A"
+            },
+            {
+              "action": "Sprint",
+              "ps5": "L3",
+              "xbox": "LS"
+            },
+            {
+              "action": "Respawn",
+              "ps5": "D-Pad Down",
+              "xbox": "Verified only on PS5 HUD"
+            },
+            {
+              "action": "Menus",
+              "ps5": "Touchpad",
+              "xbox": "Not publicly confirmed"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Standalone console bindings for Kick, Lock-On, Crouch, and Swap Hands were not confirmed in public sources. Older fan pages describe an earlier controller layout without dedicated grab buttons; newer December 2026 footage confirms L1/R1 and LB/RB for grabs."
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "heading": "Mobile controls",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "A virtual thumbstick sits on the left, with a hurt indicator highlighting injured body parts.",
+            "The upper-right HUD has stamina, GIVE UP or RESPAWN, and SPRINT.",
+            "The lower-right cluster has L, R, L+R Guard, Grab L, Grab R, Kick, and Jump."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Spin setting",
+          "text": "Settings > Gameplay exposes Spin Speed. The verified source recommends **1.10x** for stable dropkicks and **2.00x** for maximum aerial tricks."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "question": "Why do my punches feel reversed on PC?",
+              "answer": "The hands are intentionally crossed. Practice with Left Click as the right hand and Right Click as the left hand."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

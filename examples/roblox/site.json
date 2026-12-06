@@ -1,0 +1,26 @@
+{
+  "templateVersion": "1.0.1",
+  "initialized": true,
+  "name": "Example Quest Game",
+  "shortName": "Example Quest",
+  "slug": "example-quest",
+  "platform": "roblox",
+  "siteUrl": "https://roblox.example-site.test",
+  "locale": "en",
+  "officialUrl": "https://www.example.com/example-quest",
+  "contact": {
+    "email": "editor@example-site.test",
+    "operatorName": "Example Test Publishing"
+  },
+  "seo": {
+    "defaultOgImage": "/images/og-default.svg",
+    "twitterCard": "summary_large_image"
+  },
+  "analytics": {
+    "gaMeasurementId": "G-TESTROBLOX"
+  },
+  "indexNow": {
+    "enabled": true,
+    "key": "c0ffee00000000000000000000000001"
+  }
+}

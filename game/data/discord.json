@@ -1,0 +1,70 @@
+{
+  "heading": "Half Punch Discord and official Roblox community",
+  "summary": "The Big G Studio Roblox community is the verified official community and unlocks Grab. A separate 11,056-member Discord server is active, but it was not linked on the official Roblox experience page at verification.",
+  "sections": [
+    {
+      "id": "official",
+      "heading": "Official community status",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            {
+              "key": "link",
+              "label": "Link"
+            },
+            {
+              "key": "status",
+              "label": "Status"
+            },
+            {
+              "key": "size",
+              "label": "Snapshot"
+            }
+          ],
+          "rows": [
+            {
+              "link": "[The Big G Studio on Roblox](https://www.roblox.com/communities/597522028/the-big-g-studio)",
+              "status": "Official, verified on the Roblox page",
+              "size": "1.4M+"
+            },
+            {
+              "link": "[Half Punch Discord directory listing](https://discord.com/servers/roblox-half-punch-1523567727401373806)",
+              "status": "Community server; not linked on Roblox page",
+              "size": "11,056 members; 1,224 online"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "title": "Do not call the Discord official",
+          "text": "The server appears real and active, but the December 4, 2026 check found it **not linked** on the official Roblox experience page."
+        }
+      ]
+    },
+    {
+      "id": "safety",
+      "heading": "Avoid community scams",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Never enter your Roblox password into a third-party site or Discord bot.",
+            "Ignore requests to buy a code or redeem a Kill Sound ID for free Coins; Half Punch has no code system.",
+            "Treat giveaways as unverified unless the official Roblox community itself publishes them."
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "question": "Which link unlocks Grab?",
+              "answer": "Join the official The Big G Studio Roblox community. That requirement is displayed by the game's Upgrade flow."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

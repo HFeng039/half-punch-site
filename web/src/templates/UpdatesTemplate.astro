@@ -1,0 +1,25 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import InlineText from "../components/InlineText.astro";
+
+interface Props { page: any; content: any; pages: any[]; }
+const { page, content, pages } = Astro.props;
+---
+
+<BaseLayout title={page.seo.title} description={page.seo.description} route={page.route} pages={pages} ogImage={page.seo.ogImage} publishedAt={page.publishedAt} updatedAt={page.updatedAt} content={content}>
+  <div class="mx-auto max-w-5xl px-4 py-10">
+    <h1 class="text-3xl font-black sm:text-5xl">{content.heading}</h1>
+    <p class="mt-4 max-w-3xl text-lg leading-8 text-muted">{content.intro}</p>
+    <div class="mt-8 grid gap-5">
+      {content.entries.map((entry: any) => (
+        <article class="panel p-5">
+          <div class="flex flex-wrap items-center gap-2"><span class="type-badge rounded px-2 py-1 text-xs font-bold uppercase">{entry.type}</span><time datetime={entry.releasedAt}>{entry.releasedAt}</time></div>
+          <h2 class="mt-3 text-xl font-black">{entry.title}</h2>
+          <p class="mt-2 leading-7"><InlineText nodes={entry.summary} /></p>
+          <ul class="mt-4 list-disc space-y-2 pl-5">{entry.changes.map((change: string) => <li><InlineText nodes={change} /></li>)}</ul>
+          {entry.sources.length > 0 && <p class="mt-4 text-sm text-muted">Sources: {entry.sources.map((source: any) => <a class="font-semibold underline" href={source.url} rel="noopener">{source.label}</a>)}</p>}
+        </article>
+      ))}
+    </div>
+  </div>
+</BaseLayout>

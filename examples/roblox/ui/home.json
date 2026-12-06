@@ -1,0 +1,9 @@
+{
+  "hero": {
+    "layout": "split",
+    "backgroundImage": "/images/copper-blade.svg",
+    "overlayOpacity": 0.68,
+    "headingPlacement": "start"
+  },
+  "sections": ["featured", "content"]
+}

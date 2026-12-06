@@ -1,0 +1,12 @@
+{
+  "hero": {
+    "layout": "split",
+    "backgroundImage": "/images/official/half-punch-masked-fighter-hero-2d0538cb10f3.webp",
+    "overlayOpacity": 1,
+    "headingPlacement": "start"
+  },
+  "sections": [
+    "featured",
+    "content"
+  ]
+}

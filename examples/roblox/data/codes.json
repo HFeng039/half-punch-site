@@ -1,0 +1,11 @@
+{
+  "heading": "Example Quest codes",
+  "intro": "This fixture checks status rendering and code copy controls.",
+  "codes": [
+    {"code":"TEST-ACTIVE","reward":"A fictional **test crate**","status":"active","verifiedAt":"2026-12-03","sources":[{"label":"Fixture publisher","url":"https://example.com/codes","verifiedAt":"2026-12-03"}]},
+    {"code":"TEST-EXPIRED","reward":null,"status":"expired","expiresAt":"2026-12-02","sources":[]},
+    {"code":"TEST-UNKNOWN","reward":null,"status":"unknown","sources":[]}
+  ],
+  "redeemSteps": ["Open the fictional settings menu.","Choose the test redeem field.","Enter the displayed test code."],
+  "faq": [{"type":"faq","items":[{"question":"Are these real codes?","answer":"No. These values are only template fixtures."}]}]
+}

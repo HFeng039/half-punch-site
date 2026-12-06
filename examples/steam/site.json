@@ -1,0 +1,15 @@
+{
+  "templateVersion": "1.0.1",
+  "initialized": true,
+  "name": "Example Star Protocol",
+  "shortName": "Star Protocol",
+  "slug": "example-star-protocol",
+  "platform": "steam",
+  "siteUrl": "https://steam.example-site.test",
+  "locale": "en",
+  "officialUrl": "https://store.example.com/example-star-protocol",
+  "contact": {"email":"editor@example-site.test","operatorName":"Example Test Publishing"},
+  "seo": {"defaultOgImage":"/images/og-default.svg","twitterCard":"summary_large_image"},
+  "analytics": {"gaMeasurementId":null},
+  "indexNow": {"enabled":false,"key":null}
+}

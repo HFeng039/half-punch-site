@@ -1,0 +1,2 @@
+{
+  "heading":"Mission walkthrough","summary":"A fictional test walkthrough for the Steam fixture.","sections":[{"id":"mission-loop","heading":"Mission loop","blocks":[{"type":"steps","items":["Launch the fictional mission.","Scan the **test relay**.","Return to the [ship library](/library/ships/)."]},{"type":"callout","tone":"success","title":"Test complete","text":"This fixture is not factual."}]}]}

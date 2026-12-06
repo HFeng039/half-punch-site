@@ -1,0 +1,111 @@
+{
+  "heading": "Half Punch Guide",
+  "summary": "Half Punch is a Roblox physics ragdoll brawler by The Big G Studio. Find PC, console, and mobile controls, all 7 combos, Kill Sound IDs, upgrade caps, private server details, and current codes status in one place.",
+  "featuredPageIds": [
+    "controls",
+    "kill-sound-ids",
+    "combos",
+    "how-to-grab",
+    "upgrades",
+    "private-server",
+    "codes",
+    "gamepasses"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "heading": "What Half Punch is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Half Punch uses raised hands, mouse and stick swings, grabs, kicks, and ragdoll physics. Up to seven players share a server, with Free For All, 1v1, 2v2, and 3v3 modes. The game was created on October 26, 2026 and is separate from the Steam game Half Sword."
+        },
+        {
+          "type": "image",
+          "src": "/images/official/half-punch-aerial-clash-hero-18e078c913ac.webp",
+          "alt": "Two blocky fighters clashing in mid-air",
+          "caption": "Official promotional artwork from the Half Punch Roblox game page."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Snapshot dates",
+          "text": "Live metrics and store prices are dated snapshots from December 2-4, 2026. They are useful context, not live guarantees."
+        }
+      ]
+    },
+    {
+      "id": "status",
+      "heading": "Verified game status",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            {
+              "key": "metric",
+              "label": "Metric"
+            },
+            {
+              "key": "snapshot",
+              "label": "Verified snapshot"
+            }
+          ],
+          "rows": [
+            {
+              "metric": "Visits",
+              "snapshot": "45.6M+ (Dec 3, 2026 via half--punch.wiki; 43.7M on Rolimon's Dec 2)"
+            },
+            {
+              "metric": "Rating",
+              "snapshot": "92.2% positive (120K+ likes)"
+            },
+            {
+              "metric": "Favorites",
+              "snapshot": "168K+"
+            },
+            {
+              "metric": "Peak players",
+              "snapshot": "76,955–77,760"
+            },
+            {
+              "metric": "Server cap",
+              "snapshot": 7
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The latest Studio update was recorded at 20:49 UTC on December 3, 2026. The studio had not published written patch notes for it at verification time."
+        }
+      ]
+    },
+    {
+      "id": "start",
+      "heading": "Where to start",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "[Learn the crossed PC, console, and mobile controls](/controls/).",
+            "[Browse the dedicated and universal kill sound list](/kill-sound-ids/).",
+            "[Unlock Grab through the official Roblox community](/how-to-grab/).",
+            "[Check why no Half Punch codes currently exist](/codes/)."
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "question": "Who makes Half Punch?",
+              "answer": "The Big G Studio, with gwns099 listed as owner. Its official Roblox community had 1.4 million or more members at verification."
+            },
+            {
+              "question": "Does Half Punch support voice chat or camera input?",
+              "answer": "No. The December 2026 game snapshot marked both voice chat and camera support as unavailable."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
