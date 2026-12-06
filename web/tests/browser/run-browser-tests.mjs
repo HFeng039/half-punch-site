@@ -6,6 +6,7 @@ import { spawnSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { chromium } from "@playwright/test";
 import { loadSite } from "../../src/lib/game-loader.mjs";
+import { fullTitle } from "../../src/lib/seo.mjs";
 import { loadValidatedPages, publishedPages } from "../../src/lib/routes.mjs";
 import { loadTheme } from "../../src/lib/ui-schema.mjs";
 
@@ -271,14 +272,14 @@ if (realSiteEnabled) {
   const realOrigin = `https://${realHostname}:${ports.real}`;
   const storageKey = `${realSite.slug}-consent`;
   for (const registeredPage of realPages) {
-    const expectedSeo = await page.evaluate(({ title, description, shortName }) => {
+    const expectedSeo = await page.evaluate(({ title, description }) => {
       const decode = (value) => {
         const decoder = document.createElement("textarea");
         decoder.innerHTML = value;
         return decoder.value;
       };
-      return { title: decode(shortName ? `${title} | ${shortName}` : title), description: decode(description) };
-    }, { ...registeredPage.seo, shortName: realSite.shortName });
+      return { title: decode(title), description: decode(description) };
+    }, { title: fullTitle(registeredPage.seo.title, realSite), description: registeredPage.seo.description });
     await page.evaluate(() => localStorage.clear());
     for (const [viewportName, width, height] of viewports) {
       await page.setViewportSize({ width, height });

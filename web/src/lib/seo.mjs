@@ -16,7 +16,12 @@ export function validateAssetReference(gameDir, assetPath, label) {
 }
 
 export function fullTitle(pageTitle, site) {
-  return site?.shortName ? `${pageTitle} | ${site.shortName}` : pageTitle;
+  const brand = site?.shortName;
+  if (!brand) return pageTitle;
+
+  const escapedBrand = brand.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const brandPattern = new RegExp(`(^|[^\\p{L}\\p{N}])${escapedBrand}([^\\p{L}\\p{N}]|$)`, "u");
+  return brandPattern.test(pageTitle) ? pageTitle : `${pageTitle} | ${brand}`;
 }
 
 export function structuredDataForPage({ site, page, content }) {

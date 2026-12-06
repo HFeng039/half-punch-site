@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { buildManifest } from "./build-manifest.mjs";
+import { fullTitle } from "../src/lib/seo.mjs";
 import { computeBuildId } from "../src/lib/build-id.mjs";
 
 function htmlRoutes(distDir) {
@@ -56,7 +57,7 @@ function assertSeo(html, route, site, pages) {
     if (!/\balt=/.test(match[0])) throw new Error(`Image without alt in ${route}`);
   }
   const page = pages.find((entry) => entry.route === route);
-  const expectedTitle = `${page.seo.title}${site.shortName ? ` | ${site.shortName}` : ""}`;
+  const expectedTitle = fullTitle(page.seo.title, site);
   if (title !== expectedTitle) throw new Error(`Title mismatch for ${route}`);
 }
 
