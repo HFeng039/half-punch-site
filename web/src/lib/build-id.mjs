@@ -7,11 +7,14 @@ function comparePaths(left, right) {
 }
 
 function walkInputs(root, current = root, output = []) {
+  const excludedFiles = new Set([".DS_Store", "Thumbs.db", "desktop.ini"]);
   for (const entry of fs.readdirSync(current, { withFileTypes: true })) {
     const target = path.join(current, entry.name);
     const relative = path.relative(root, target).split(path.sep).join("/");
     if (entry.isDirectory()) {
       walkInputs(root, target, output);
+    } else if (entry.isFile() && excludedFiles.has(entry.name)) {
+      continue;
     } else if (entry.isFile()) {
       const stat = fs.lstatSync(target);
       if (stat.isSymbolicLink()) throw new Error(`Build input must not be a symbolic link: ${relative}`);
