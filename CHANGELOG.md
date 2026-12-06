@@ -1,5 +1,9 @@
 # Changelog
 
+### Initial public release
+
+- Published the accepted Half Punch guide site and production deployment configuration.
+
 ## 1.0.1 - 2026-12-04
 
 ### Fixed

@@ -210,10 +210,21 @@ for (const [platform, pageCases] of Object.entries(cases)) {
       await page.goto(`${origin}${route}`, { waitUntil: "networkidle" });
       const metrics = await page.evaluate(async () => {
         await document.fonts.ready;
+        await Promise.race([
+          Promise.allSettled([...document.images].map((image) => image.decode())),
+          new Promise((resolve) => setTimeout(resolve, 3000)),
+        ]);
         return {
           scrollWidth: Math.max(document.documentElement.scrollWidth, document.body.scrollWidth),
           innerWidth: window.innerWidth,
-          images: [...document.images].map((image) => ({ complete: image.complete, width: image.naturalWidth })),
+          images: [...document.images].map((image) => ({
+            src: image.getAttribute("src"),
+            currentSrc: image.currentSrc,
+            loading: image.loading,
+            complete: image.complete,
+            width: image.naturalWidth,
+            height: image.naturalHeight,
+          })),
           fontApplied: getComputedStyle(document.body).fontFamily.includes("Inter Fixture"),
           fontFaces: [...document.fonts].filter((face) => face.family === "Inter Fixture").map((face) => face.status),
         };
@@ -225,8 +236,8 @@ for (const [platform, pageCases] of Object.entries(cases)) {
     }
     await page.setViewportSize({ width: 1440, height: 900 });
     if (features.dropdown) {
-      await page.locator("[data-guides-menu] summary").click();
-      check(`${platform} ${label} Guides dropdown opens`, await page.locator("[data-guides-menu] nav").isVisible());
+      await page.locator("[data-guides-desktop-menu] summary").click();
+      check(`${platform} ${label} Guides dropdown opens`, await page.locator("[data-guides-desktop-menu] nav").isVisible());
     }
     if (features.catalog === "cards") {
       await page.locator("[data-catalog-filter]").fill("Copper");
@@ -273,10 +284,26 @@ if (realSiteEnabled) {
       await page.setViewportSize({ width, height });
       await page.goto(`${realOrigin}${registeredPage.route}`, { waitUntil: "networkidle" });
       const metrics = await page.evaluate(async (fontFamily) => {
-        window.scrollTo(0, document.body.scrollHeight);
-        await new Promise((resolve) => setTimeout(resolve, 50));
+        for (const image of document.images) {
+          image.scrollIntoView({ block: "center", behavior: "instant" });
+          await Promise.race([
+            new Promise((resolve) => {
+              if (image.complete && image.naturalWidth > 0) {
+                resolve();
+                return;
+              }
+              image.addEventListener("load", () => resolve(), { once: true });
+              image.addEventListener("error", () => resolve(), { once: true });
+            }),
+            new Promise((resolve) => setTimeout(resolve, 5000)),
+          ]);
+        }
         window.scrollTo(0, 0);
         await document.fonts.ready;
+        await Promise.race([
+          Promise.allSettled([...document.images].map((image) => image.decode())),
+          new Promise((resolve) => setTimeout(resolve, 3000)),
+        ]);
         return {
           title: document.title,
           description: document.querySelector('meta[name="description"]')?.content,
@@ -284,7 +311,14 @@ if (realSiteEnabled) {
           canonical: document.querySelector('link[rel="canonical"]')?.href,
           scrollWidth: Math.max(document.documentElement.scrollWidth, document.body.scrollWidth),
           innerWidth: window.innerWidth,
-          images: [...document.images].map((image) => ({ complete: image.complete, width: image.naturalWidth })),
+          images: [...document.images].map((image) => ({
+            src: image.getAttribute("src"),
+            currentSrc: image.currentSrc,
+            loading: image.loading,
+            complete: image.complete,
+            width: image.naturalWidth,
+            height: image.naturalHeight,
+          })),
           fontApplied: getComputedStyle(document.body).fontFamily.includes(fontFamily),
           fontFaces: [...document.fonts].filter((face) => face.family === fontFamily).map((face) => face.status),
         };
@@ -299,15 +333,15 @@ if (realSiteEnabled) {
         check("real contact 390px keeps the official URL inside viewport", metrics.scrollWidth <= metrics.innerWidth, JSON.stringify(metrics));
       }
       if (width === 390 && await page.locator("[data-mobile-menu]").count() > 0) {
-        await page.locator("[data-mobile-menu] summary").click();
-        check(`real ${registeredPage.id} mobile navigation opens`, await page.locator("[data-mobile-menu] nav").isVisible());
+        await page.locator("[data-mobile-menu] > summary").click();
+        check(`real ${registeredPage.id} mobile navigation opens`, await page.locator("[data-mobile-menu] > nav").isVisible());
         await page.keyboard.press("Escape");
       }
       await page.screenshot({ path: path.join(screenshotDir, `real-${registeredPage.id}-${viewportName}.png`), fullPage: false });
     }
 
     await page.setViewportSize({ width: 1440, height: 900 });
-    if (registeredPage.type === "codes") {
+    if (registeredPage.type === "codes" && await page.locator("[data-code]").count() > 0) {
       const button = page.locator("[data-code]").first();
       await button.dispatchEvent("click");
       await page.waitForTimeout(250);

@@ -28,7 +28,7 @@ const primaryAfterGuides = controlsIndex >= 0 ? primary.slice(controlsIndex + 1)
         >{entry.label}</a>
       ))}
       {guides.length > 0 && (
-        <details class="relative" data-guides-menu>
+        <details class="relative" data-guides-desktop-menu>
           <summary class="site-menu-summary cursor-pointer list-none rounded px-3 py-2 text-sm font-semibold">Guides</summary>
           <nav class="site-menu-panel absolute right-0 top-12 w-56 rounded border border-line p-2" aria-label="Guides">
             {guides.map((entry: any) => (
@@ -52,7 +52,7 @@ const primaryAfterGuides = controlsIndex >= 0 ? primary.slice(controlsIndex + 1)
           <a href={entry.route} class:list={["site-menu-link block rounded px-3 py-2 font-semibold", isActive(entry.route) ? "text-accent" : ""]} aria-current={isActive(entry.route) ? "page" : undefined}>{entry.label}</a>
         ))}
         {guides.length > 0 && (
-          <details class="relative" data-guides-menu>
+          <details class="relative" data-guides-mobile-menu>
             <summary class="site-menu-summary cursor-pointer list-none rounded px-3 py-2 font-semibold">Guides</summary>
             <nav class="site-menu-panel absolute right-0 top-10 w-56 rounded border border-line p-2" aria-label="Guides mobile">
               {guides.map((entry: any) => (
