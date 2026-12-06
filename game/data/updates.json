@@ -150,6 +150,24 @@
           "verifiedAt": "2026-12-03"
         }
       ]
+    },
+    {
+      "id": "official-update-2026-12-06",
+      "title": "Silent Studio update",
+      "type": "update",
+      "releasedAt": "2026-12-06",
+      "summary": "Roblox recorded another Studio update without published patch notes.",
+      "changes": [
+        "The official Roblox games API reported the update at 00:05:52.536 UTC on December 6, 2026.",
+        "No official written patch notes were available for this update at verification time."
+      ],
+      "sources": [
+        {
+          "label": "Roblox games API",
+          "url": "https://games.roblox.com/v1/games?universeIds=10773149360",
+          "verifiedAt": "2026-12-06"
+        }
+      ]
     }
   ]
 }

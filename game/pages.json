@@ -157,10 +157,10 @@
       "status": "published",
       "dataFile": "codes.json",
       "publishedAt": "2026-12-05",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-06",
       "seo": {
         "title": "Half Punch Codes: Current Redemption Status",
-        "description": "Half Punch has no code redemption system and no active or expired codes as of December 4, 2026. Avoid fake codes and Kill Sound ID confusion."
+        "description": "Half Punch has no code redemption system and no active or expired codes as of December 6, 2026. Avoid fake codes and Kill Sound ID confusion."
       },
       "navigation": [
         {
@@ -257,10 +257,10 @@
       "status": "published",
       "dataFile": "updates.json",
       "publishedAt": "2026-12-05",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-06",
       "seo": {
         "title": "Half Punch Updates & Silent Change Timeline",
-        "description": "Track verified Half Punch launch, downtime, Monster, economy and X2 price changes through the silent Studio update on December 3, 2026."
+        "description": "Track verified Half Punch launch, downtime, Monster, economy and X2 price changes through the silent Studio update on December 6, 2026."
       },
       "navigation": [
         {
@@ -377,14 +377,21 @@
       "id": "vs-half-sword",
       "route": "/half-punch-vs-half-sword/",
       "type": "article",
-      "status": "draft",
-      "publishedAt": "2026-12-05",
-      "updatedAt": "2026-12-05",
+      "status": "published",
+      "dataFile": "half-punch-vs-half-sword.json",
+      "publishedAt": "2026-12-06",
+      "updatedAt": "2026-12-06",
       "seo": {
         "title": "Half Punch vs Half Sword: Verified Comparison",
-        "description": "A planned Half Punch and Half Sword comparison remains unpublished until independent gameplay and platform evidence is verified."
+        "description": "Compare Roblox Half Punch with Steam Half Sword and Normalno Games' unrelated Steam Half Punch by developer, platform, price and gameplay."
       },
-      "navigation": []
+      "navigation": [
+        {
+          "placement": "footer",
+          "label": "VS Half Sword",
+          "order": 115
+        }
+      ]
     }
   ]
 }

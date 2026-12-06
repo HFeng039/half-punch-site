@@ -18,7 +18,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Half Punch uses raised hands, mouse and stick swings, grabs, kicks, and ragdoll physics. Up to seven players share a server, with Free For All, 1v1, 2v2, and 3v3 modes. The game was created on October 26, 2026 and is separate from the Steam game Half Sword."
+          "text": "Half Punch uses raised hands, mouse and stick swings, grabs, kicks, and ragdoll physics. Up to seven players share a server, with Free For All, 1v1, 2v2, and 3v3 modes. The game was created on October 26, 2026 and is separate from [the Steam game Half Sword](/half-punch-vs-half-sword/)."
         },
         {
           "type": "image",
@@ -30,7 +30,7 @@
           "type": "callout",
           "tone": "info",
           "title": "Snapshot dates",
-          "text": "Live metrics and store prices are dated snapshots from December 2-4, 2026. They are useful context, not live guarantees."
+          "text": "Core metrics and Gamepass prices were checked on December 6, 2026. They are dated snapshots, not live guarantees."
         }
       ]
     },
@@ -53,19 +53,19 @@
           "rows": [
             {
               "metric": "Visits",
-              "snapshot": "45.6M+ (Dec 3, 2026 via half--punch.wiki; 43.7M on Rolimon's Dec 2)"
+              "snapshot": "61.2M+ (61,228,122 on Dec 6, 2026)"
             },
             {
               "metric": "Rating",
-              "snapshot": "92.2% positive (120K+ likes)"
+              "snapshot": "92.4% positive (158,112 likes on Dec 6, 2026)"
             },
             {
               "metric": "Favorites",
-              "snapshot": "168K+"
+              "snapshot": "216K+ (216,020 on Dec 6, 2026)"
             },
             {
               "metric": "Peak players",
-              "snapshot": "76,955–77,760"
+              "snapshot": "Not rechecked on Dec 6; prior Dec 3 snapshot was 76,955-77,760"
             },
             {
               "metric": "Server cap",
@@ -75,7 +75,7 @@
         },
         {
           "type": "paragraph",
-          "text": "The latest Studio update was recorded at 20:49 UTC on December 3, 2026. The studio had not published written patch notes for it at verification time."
+          "text": "The latest Studio update was recorded at 00:05:52.536 UTC on December 6, 2026. The studio had not published written patch notes for it at verification time."
         }
       ]
     },

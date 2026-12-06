@@ -1,0 +1,130 @@
+{
+  "heading": "Half Punch vs Half Sword: Which Game Is Which?",
+  "summary": "Roblox Half Punch is a free fighting game inspired by Half Sword. Steam Half Sword is a $24.99 Early Access medieval combat simulator, while Normalno Games is making another, unrelated Steam game called Half Punch.",
+  "sections": [
+    {
+      "id": "quick-answer",
+      "heading": "Quick answer",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The same words can point to three different products. This page is about **Half Punch** on Roblox by The Big G Studio. Its official description says it is a physic-based fighting game inspired by Half Sword, but it is not that Steam game."
+        },
+        {
+          "type": "table",
+          "columns": [
+            {
+              "key": "product",
+              "label": "Product"
+            },
+            {
+              "key": "maker",
+              "label": "Developer"
+            },
+            {
+              "key": "platform",
+              "label": "Platform"
+            },
+            {
+              "key": "price",
+              "label": "Price"
+            },
+            {
+              "key": "state",
+              "label": "Release state"
+            }
+          ],
+          "rows": [
+            {
+              "product": "Half Punch",
+              "maker": "The Big G Studio",
+              "platform": "Roblox",
+              "price": "Free; optional Roblox Gamepasses are separate",
+              "state": "Live"
+            },
+            {
+              "product": "Half Sword",
+              "maker": "Half Sword Games",
+              "platform": "Windows",
+              "price": "$24.99 USD",
+              "state": "Early Access, released Jan 30, 2026"
+            },
+            {
+              "product": "Half Punch",
+              "maker": "Normalno Games",
+              "platform": "Windows",
+              "price": "No current price overview",
+              "state": "Coming Soon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roblox-half-punch",
+      "heading": "Roblox Half Punch",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Half Punch guide on this site covers Universe ID `10773149360` and Place ID `73547227876007`. The Big G Studio makes the game, and the official Roblox listing describes it as a physic-based fighting game inspired by Half Sword."
+        },
+        {
+          "type": "list",
+          "items": [
+            "The base game is free; optional Roblox Gamepasses are separate.",
+            "Servers hold up to seven players.",
+            "For current controls and platform differences, use the [Half Punch controls guide](/controls/).",
+            "For dated Roblox changes, see the [updates timeline](/updates/)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "steam-half-sword",
+      "heading": "Steam Half Sword",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Steam's Half Sword is a different product by Half Sword Games and published by Game Seer Publishing. Steam App ID `2397300` is a Windows game priced at $24.99 USD. It entered Early Access on Jan 30, 2026, and its official description calls it a physics-based medieval combat simulator with historically accurate 15th-century arms and armor."
+        },
+        {
+          "type": "paragraph",
+          "text": "The source used here is the [Steam Appdetails API](https://store.steampowered.com/api/appdetails?appids=2397300&l=english&cc=us), checked on Dec. 6, 2026."
+        }
+      ]
+    },
+    {
+      "id": "unrelated-steam-half-punch",
+      "heading": "The other Steam Half Punch",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A second Steam game is also named Half Punch. Steam App ID `4303750` is by Normalno Games, which is also its publisher. It is listed for Windows as Coming Soon and has no current price overview."
+        },
+        {
+          "type": "paragraph",
+          "text": "Normalno Games' official Steam description says this Half Punch is a boxing game with totally accurate physics. It mentions slipping and dodging, damage driven by body momentum and position, multiple game modes, and singleplayer, online, and local multiplayer options. Its Appdetails record is available through [Steam Appdetails API](https://store.steampowered.com/api/appdetails?appids=4303750&l=english&cc=us)."
+        }
+      ]
+    },
+    {
+      "id": "how-to-tell-them-apart",
+      "heading": "How to tell them apart",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            "Check the platform first. The guide you are reading is for Roblox Half Punch.",
+            "Check the developer. Roblox Half Punch is by The Big G Studio, while the other Steam game named Half Punch is by Normalno Games.",
+            "Check the product. Steam Half Sword is the medieval combat simulator that inspired Roblox Half Punch, not a port of it.",
+            "Check price and release state. The Roblox game is free and live; Steam Half Sword costs $24.99 USD in Early Access; Normalno Games' Steam Half Punch is Coming Soon."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "For Half Punch gameplay rather than name disambiguation, start with [all 7 verified combos](/combos/) or the [Gamepass and shop snapshot](/gamepasses/)."
+        }
+      ]
+    }
+  ]
+}
