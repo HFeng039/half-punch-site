@@ -13,6 +13,7 @@
           "text": "The official in-game help uses Left Click for the **right** hand and Right Click for the **left** hand. Moving the mouse swings a raised hand."
         },
         {
+          "priority": "high",
           "type": "image",
           "src": "/images/official/half-punch-blue-flame-punch-hero-644e022c79fa.webp",
           "alt": "Blue flame impact between two fighters",

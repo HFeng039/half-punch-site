@@ -80,7 +80,7 @@ function validatePublicAsset(gameDir, assetPath, label) {
 }
 
 function validateBlock(value, gameDir, label) {
-  const block = object(value, label, new Set(["type", "text", "ordered", "items", "columns", "rows", "src", "alt", "caption", "tone", "title", "question", "answer"]));
+  const block = object(value, label, new Set(["type", "text", "ordered", "items", "columns", "rows", "src", "alt", "caption", "priority", "tone", "title", "question", "answer"]));
   if (!BLOCK_TYPES.has(block.type)) fail(`${label}.type is not a supported semantic block`);
   switch (block.type) {
     case "paragraph":
@@ -121,10 +121,11 @@ function validateBlock(value, gameDir, label) {
       return block;
     }
     case "image": {
-      object(block, label, new Set(["type", "src", "alt", "caption"]));
+      object(block, label, new Set(["type", "src", "alt", "caption", "priority"]));
       validatePublicAsset(gameDir, block.src, `${label}.src`);
       text(block.alt, `${label}.alt`);
       block.caption = optionalText(block.caption, `${label}.caption`);
+      if (block.priority !== undefined && block.priority !== "high") fail(`${label}.priority must be "high" or omitted`);
       return block;
     }
     case "callout": {

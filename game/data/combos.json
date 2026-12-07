@@ -93,6 +93,7 @@
           "text": "Hold both attack buttons, then sweep or flick in the indicated direction for chained hooks and jabs. For Cartwheel and Backflip Kicks, jump with the stick held forward or backward and land feet first. A head-first impact can instantly knock you out."
         },
         {
+          "priority": "high",
           "type": "image",
           "src": "/images/official/half-punch-fire-punch-hero-85be2b483def.webp",
           "alt": "Fiery punch impact between two fighters",

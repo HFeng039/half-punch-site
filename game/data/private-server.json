@@ -17,6 +17,7 @@
           "text": "The in-game shop explicitly warns that nothing done in the sandbox is saved. You cannot farm persistent Coins or kill counts against bots there."
         },
         {
+          "priority": "high",
           "type": "image",
           "src": "/images/official/half-punch-game-icon-03e5a76f6dda.webp",
           "alt": "Half Punch game icon",

@@ -43,7 +43,7 @@ const tones: Record<string, string> = {
 )}
 {block.type === "image" && (
   <figure class="overflow-hidden rounded-md border border-line">
-    <img src={block.src} alt={block.alt} loading="lazy" decoding="async" class="w-full" />
+    <img src={block.src} alt={block.alt} loading={block.priority === "high" ? "eager" : "lazy"} fetchpriority={block.priority === "high" ? "high" : undefined} decoding="async" class="w-full" />
     {block.caption && <figcaption class="border-t border-line px-3 py-2 text-sm text-muted">{block.caption}</figcaption>}
   </figure>
 )}
