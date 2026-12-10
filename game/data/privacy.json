@@ -1,0 +1,67 @@
+{
+  "supplementalSections": [
+    {
+      "id": "advertising-and-third-party-cookies",
+      "heading": "Advertising and third-party cookies",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Google Analytics 4 is configured on the production site today. It is loaded only after you choose Allow, as described above."
+        },
+        {
+          "type": "paragraph",
+          "text": "This site is preparing a limited Google AdSense integration. In account-review mode, the site may expose a Google account-verification meta tag and a publisher-verification record, but it loads no advertising JavaScript. If advertising is enabled later, Google and participating advertising partners may use cookies or similar identifiers to serve, measure, limit, and protect advertising."
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "title": "Planned status, not a compliance claim",
+          "text": "A Google-native consent management platform is not active in this build. Consent for personalized advertising is a separate pre-launch requirement and will be implemented before personalized advertising is enabled in regions where consent is required."
+        }
+      ]
+    },
+    {
+      "id": "advertising-choices",
+      "heading": "Advertising choices",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If advertising is enabled, browser and device controls may limit some advertising identifiers. Google also provides account-based advertising controls, and industry pages provide opt-out tools for participating companies."
+        },
+        {
+          "type": "list",
+          "items": [
+            "[Google Ads Settings](https://adssettings.google.com/)",
+            "[How Google uses information from sites that use its services](https://policies.google.com/technologies/partner-sites)",
+            "[AboutAds opt-out tool](https://optout.aboutads.info/)",
+            "[Your Online Choices](https://www.youronlinechoices.com/)"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Industry opt-outs are browser-specific and may not apply to every device, browser profile, or advertising partner. They do not replace consent controls where consent is legally required."
+        }
+      ]
+    },
+    {
+      "id": "children-and-family-privacy",
+      "heading": "Children and family privacy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This site covers a Roblox game, so visitors may include younger players. The site has no accounts, contact forms, purchases, or user-generated content. We do not ask visitors for their age and do not knowingly collect profiles of children."
+        },
+        {
+          "type": "paragraph",
+          "text": "Younger visitors should ask a parent or guardian before sending email or changing privacy or advertising settings. Parents may contact us using the email address on the contact page."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "No child-directed designation is claimed here",
+          "text": "Any applicable advertising treatment for child or family audiences will depend on the final Google advertising configuration and applicable law. This policy does not claim that such treatment is already active."
+        }
+      ]
+    }
+  ]
+}

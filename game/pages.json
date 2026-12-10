@@ -345,9 +345,9 @@
       "route": "/privacy/",
       "type": "privacy",
       "status": "published",
-      "dataFile": null,
+      "dataFile": "privacy.json",
       "publishedAt": "2026-12-05",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-10",
       "seo": {
         "title": "Privacy Policy",
         "description": "Read how this static Half Punch guide handles server logs, email contact, analytics consent, third-party links and future production settings."
@@ -357,6 +357,26 @@
           "placement": "footer",
           "label": "Privacy",
           "order": 150
+        }
+      ]
+    },
+    {
+      "id": "disclaimer",
+      "route": "/disclaimer/",
+      "type": "article",
+      "status": "published",
+      "dataFile": "disclaimer.json",
+      "publishedAt": "2026-12-10",
+      "updatedAt": "2026-12-10",
+      "seo": {
+        "title": "Half Punch Guide Disclaimer",
+        "description": "Read the independent information, trademark, external-link, advertising, accuracy, and liability limits for this Half Punch guide."
+      },
+      "navigation": [
+        {
+          "placement": "footer",
+          "label": "Disclaimer",
+          "order": 155
         }
       ]
     },

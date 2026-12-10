@@ -1,0 +1,62 @@
+{
+  "heading": "Disclaimer",
+  "summary": "Important limits on the information, links, trademarks, and advertising-related content published by this independent game guide.",
+  "sections": [
+    {
+      "id": "information-only",
+      "heading": "Information only",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This site publishes independent, informational content about publicly available game features. It is not affiliated with, endorsed by, sponsored by, or officially connected to the game developer, publisher, platform owner, or trademark owner."
+        },
+        {
+          "type": "paragraph",
+          "text": "Game names and trademarks belong to their respective owners. They are used for identification and commentary, not to imply ownership or official endorsement."
+        }
+      ]
+    },
+    {
+      "id": "accuracy-and-availability",
+      "heading": "Accuracy and availability",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Game features, prices, events, codes, and platform behavior can change without notice. We label verification dates and unknown values where they matter, but we cannot guarantee that every detail remains current at the time you read it."
+        },
+        {
+          "type": "paragraph",
+          "text": "Use the game's official in-game information, store listing, support channels, and terms for decisions that depend on current availability, price, eligibility, or account safety."
+        }
+      ]
+    },
+    {
+      "id": "external-links-and-advertising",
+      "heading": "External links and advertising",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Links to official pages and sources are provided for convenience. We do not control those destinations and are not responsible for their content, availability, terms, or privacy practices."
+        },
+        {
+          "type": "paragraph",
+          "text": "Advertising, if enabled in the future, will be identified through the Privacy Policy. It does not imply that the advertiser, publisher, or platform endorses this site."
+        }
+      ]
+    },
+    {
+      "id": "liability",
+      "heading": "Liability",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "To the maximum extent permitted by applicable law, this site is provided as-is and its operators are not liable for losses arising from reliance on general game information, third-party changes, linked destinations, or actions taken in a game or platform account."
+        },
+        {
+          "type": "paragraph",
+          "text": "This disclaimer does not limit liability where doing so is not permitted by law."
+        }
+      ]
+    }
+  ]
+}
