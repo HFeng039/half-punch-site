@@ -3,6 +3,27 @@
   "summary": "Half Punch deliberately crosses the PC mouse hands: Left Click raises the right hand and Right Click raises the left. This guide covers punches, guards, grabs, wall climbing, respawns, and mobile HUD buttons.",
   "sections": [
     {
+      "id": "common-actions",
+      "heading": "Common actions",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Punch: hold a mouse button and swing on PC, or hold a trigger and flick the Right Stick on console.",
+            "Guard: hold both mouse buttons on PC, both triggers on console, or use L+R on mobile.",
+            "Grab: use Q/E on PC, L1/R1 on PS5, LB/RB on Xbox, or GRAB L/R on mobile.",
+            "Jump and aerial: use Space plus W/S/A/D on PC, or Jump plus a Left Stick direction on console.",
+            "Respawn: press G while down on PC or D-Pad Down on PS5; the Xbox binding is not publicly confirmed.",
+            "Spin Speed: choose Settings > Gameplay > Spin Speed; 1.10x is steadier for dropkicks and 2.00x maximizes aerial tricks."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Grab lock:** Grab only works after its unlock steps. The focused setup and troubleshooting list is in [How to Grab in Half Punch](/how-to-grab/)."
+        }
+      ]
+    },
+    {
       "id": "pc",
       "heading": "PC controls",
       "blocks": [

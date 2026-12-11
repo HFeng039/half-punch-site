@@ -1,6 +1,6 @@
 {
   "heading": "How to unlock and use Grab in Half Punch",
-  "summary": "Grab stays locked until you like the Half Punch experience and join The Big G Studio official Roblox community. The full unlock takes three steps, and the base cooldown is 30 seconds.",
+  "summary": "Unlock Grab by liking Half Punch and joining The Big G Studio official Roblox community. Then press Q/E on PC, L1/R1 on PS5, LB/RB on Xbox, or the GRAB L/R buttons on mobile.",
   "sections": [
     {
       "id": "unlock",
@@ -71,6 +71,40 @@
             {
               "question": "How long is the cooldown?",
               "answer": "The verified base cooldown is 30 seconds. Higher Grab Cooldown upgrades may change that interval, but the exact cap is unconfirmed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "troubleshooting",
+      "heading": "Grab not working",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            "Open Upgrade and make sure the GRAB row reads unlocked. If it still says locked, finish the like and community steps, rejoin Half Punch, and check the row again.",
+            "Wait until GRAB COOLDOWN reaches zero. A press during the countdown will not shorten the timer.",
+            "If the HUD says GRABBED - CAN'T GRAB, another player is holding you.",
+            "Face the target with an open hand before using the input. Grab needs a target in front of the hand."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "title": "Console community step",
+          "text": "If you can't join the Roblox community on your console, use the Roblox website or mobile app on the same account, then rejoin Half Punch."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "question": "Why can't I grab after joining the community?",
+              "answer": "Reopen Upgrade and confirm the GRAB row is unlocked. If it is still locked, the like or community action has not registered on your account yet."
+            },
+            {
+              "question": "Why does Grab work but not immediately?",
+              "answer": "The base cooldown is 30 seconds. Watch the GRAB COOLDOWN timer and wait for it to reach zero."
             }
           ]
         }
